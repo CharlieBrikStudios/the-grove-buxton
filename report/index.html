@@ -1,0 +1,882 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Grove, Buxton · Short let investment report</title>
+<meta name="description" content="Seventeen fully managed holiday apartments in the Grade II listed former Grove Hotel, Buxton. Operated by Birch Stays. Private pre-launch.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="The Grove, Buxton · Short let investment report">
+<meta property="og:description" content="Seventeen holiday apartments in a Grade II listed coaching hotel. Each one fully managed.">
+<meta property="og:image" content="https://charliebrikstudios.github.io/the-grove-buxton/report/assets/img/cover.webp">
+<meta property="og:url" content="https://charliebrikstudios.github.io/the-grove-buxton/report/">
+<meta name="theme-color" content="#1d3024">
+<link rel="preload" href="assets/fonts/besley.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/librefranklin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Besley';font-style:normal;font-weight:400 600;font-display:swap;src:url(assets/fonts/besley.woff2) format('woff2')}
+@font-face{font-family:'Besley';font-style:italic;font-weight:400;font-display:swap;src:url(assets/fonts/besley-italic.woff2) format('woff2')}
+@font-face{font-family:'Libre Franklin';font-style:normal;font-weight:300 600;font-display:swap;src:url(assets/fonts/librefranklin.woff2) format('woff2')}
+:root{
+  --forest:#1d3024;--forest2:#253c2d;--forest3:#2f4a38;--line-d:rgba(231,224,212,.16);
+  --stone:#e7e0d4;--paper:#f2ede4;--card:#faf7f1;--ink:#1c241e;--mute:#5d6a60;--line:#d3cabb;
+  --sage:#a3b6a2;--sage-d:#7f9680;--brass:#b98a5e;--brass-l:#d6b48d;
+  --serif:'Besley',Georgia,'Times New Roman',serif;--sans:'Libre Franklin',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --w:1180px;--r:4px
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:300 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 28px}
+.kick{font:500 11px/1.4 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--brass)}
+.dark .kick{color:var(--brass-l)}
+h2,h3,.caps{font-family:var(--serif);font-weight:400;text-transform:uppercase;letter-spacing:.06em;line-height:1.12;margin:0}
+h2{font-size:clamp(28px,3.6vw,44px)}
+h3{font-size:clamp(19px,1.8vw,23px)}
+p{margin:0 0 1em}
+.lede{font-size:18px;line-height:1.65;max-width:640px}
+.small{font-size:13px;color:var(--mute);line-height:1.55}
+.dark{background:var(--forest);color:var(--stone)}
+.dark .small{color:rgba(231,224,212,.62)}
+.num{font-family:var(--serif);font-weight:400;letter-spacing:-.01em;font-variant-numeric:lining-nums}
+.logo-brik{display:block;width:78px;height:29px;background:currentColor;-webkit-mask:url(assets/img/logo.webp) left center/contain no-repeat;mask:url(assets/img/logo.webp) left center/contain no-repeat}
+.lg svg{display:block;width:100%;height:auto}
+.btn{display:inline-flex;align-items:center;gap:10px;border:0;border-radius:100px;padding:14px 24px;font:500 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;background:var(--brass);color:#1b1a16;transition:background .2s,transform .2s}
+.btn:hover{background:var(--brass-l)}
+.btn.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 1px currentColor}
+.btn.ghost:hover{background:rgba(185,138,94,.14)}
+.btn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6}
+.ic{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+
+/* ---------- canopy motif (the 1883 cast iron glazed canopy) ---------- */
+.canopy{display:block;width:100%;height:96px;color:var(--brass)}
+.canopy path{fill:none;stroke:currentColor;stroke-width:1.1;vector-effect:non-scaling-stroke}
+.canopy .gl{stroke-opacity:.45}
+
+/* ---------- cover ---------- */
+#cover{position:fixed;inset:0;z-index:60;display:flex;flex-direction:column;background:#101a13 center/cover no-repeat;color:var(--stone);transition:opacity .7s ease,visibility .7s}
+#cover:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 46% 42% at 50% 46%,rgba(16,26,19,.62),rgba(16,26,19,0) 100%),linear-gradient(180deg,rgba(16,26,19,.72) 0%,rgba(16,26,19,.42) 40%,rgba(16,26,19,.9) 100%)}
+#cover>*{position:relative}
+#cover.gone{opacity:0;visibility:hidden}
+.cv-top{display:flex;justify-content:space-between;align-items:center;padding:22px 28px;font:500 10.5px/1 var(--sans);letter-spacing:.26em;text-transform:uppercase}
+.cv-top .pl{display:inline-flex;gap:9px;align-items:center;color:var(--brass-l)}
+.cv-top .pl i{width:7px;height:7px;border-radius:50%;background:var(--brass-l);box-shadow:0 0 0 0 rgba(214,180,141,.7);animation:pulse 2.4s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(214,180,141,0)}100%{box-shadow:0 0 0 0 rgba(214,180,141,0)}}
+.cv-mid{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 24px}
+.cv-mid .lg{width:min(380px,70vw);color:var(--stone)}
+.cv-mid .kick{margin:0 0 26px;color:var(--stone);opacity:.85}
+.cv-mid p{max-width:520px;margin:30px auto 30px;font-size:15.5px;opacity:.9}
+.cv-foot{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;padding:0 28px 26px}
+.cv-agent{display:flex;gap:12px;align-items:center;font-size:12.5px;line-height:1.45;text-align:right}
+.cv-agent a{text-decoration:none;opacity:.8}
+.av{width:42px;height:42px;border-radius:50%;background:#333 center 18%/cover;flex:none;box-shadow:0 0 0 1px rgba(231,224,212,.4)}
+
+/* ---------- header ---------- */
+.hdr{position:sticky;top:0;z-index:40;background:rgba(242,237,228,.94);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+.hdr .wrap{display:flex;align-items:center;gap:18px;height:64px}
+.hdr .lg{width:64px;color:var(--forest)}
+.hdr .sep{width:1px;height:26px;background:var(--line)}
+.hdr .grow{flex:1}
+.agent{display:flex;align-items:center;gap:10px;background:none;border:0;padding:4px;text-align:left}
+.agent .av{width:36px;height:36px}
+.agent b{display:block;font-weight:500;font-size:13.5px;line-height:1.2}
+.agent span span{display:block;font-size:11.5px;color:var(--mute)}
+.acard{position:absolute;right:28px;top:60px;width:340px;background:var(--card);border:1px solid var(--line);border-radius:6px;box-shadow:0 24px 60px rgba(20,30,22,.2);padding:20px;display:none}
+.acard.on{display:block}
+.acard .ah{display:flex;gap:14px;align-items:center;margin-bottom:12px}
+.acard .ah .av{width:58px;height:58px}
+.acard .ah b{font-family:var(--serif);font-weight:400;font-size:19px;display:block}
+.acard .ah span{font-size:12px;color:var(--mute)}
+.acard p{font-size:13.5px}
+.abtns{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:6px}
+.abtns a{display:flex;justify-content:center;align-items:center;gap:6px;padding:10px 6px;border-radius:100px;border:1px solid var(--line);font:500 12px var(--sans);text-decoration:none}
+.abtns a.wa{background:var(--forest);color:var(--stone);border-color:var(--forest)}
+.agentwrap{position:static}
+
+/* ---------- chapter rail ---------- */
+.rail{position:fixed;left:22px;top:50%;transform:translateY(-50%);z-index:30;display:flex;flex-direction:column;gap:2px;opacity:0;transition:opacity .4s}
+.rail.on{opacity:1}
+.rail a{display:flex;align-items:center;gap:10px;text-decoration:none;font:500 10px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--mute);padding:6px 0}
+.rail a i{width:14px;height:1px;background:currentColor;transition:width .3s}
+.rail a span{opacity:0;transform:translateX(-4px);transition:.25s;white-space:nowrap;background:var(--paper);padding:3px 6px;border-radius:3px}
+.rail:hover a span,.rail a.on span{opacity:1;transform:none}
+.rail a.on{color:var(--brass)}
+.rail a.on i{width:30px}
+.rail.ondark a{color:rgba(231,224,212,.55)}
+.rail.ondark a span{background:var(--forest)}
+.rail.ondark a.on{color:var(--brass-l)}
+@media(max-width:1340px){.rail{display:none}}
+
+/* ---------- sections ---------- */
+section.band{padding:110px 0}
+.chhead{display:grid;grid-template-columns:minmax(120px,auto) 1fr;column-gap:34px;gap:20px;align-items:end;margin-bottom:54px}
+.chno{font:400 72px/0.8 var(--serif);color:var(--brass);font-style:italic}
+.dark .chno{color:var(--brass-l)}
+.chhead .kick{display:block;margin-bottom:12px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.rule{border:0;border-top:1px solid var(--line);margin:0}
+.dark .rule{border-color:var(--line-d)}
+
+/* intro */
+.intro{padding:70px 0 0}
+.intro .top{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:end}
+.intro .lg{width:min(320px,80%);color:var(--forest);margin:18px 0 26px}
+.intro h1{font:400 clamp(22px,2.3vw,30px)/1.25 var(--serif);text-transform:uppercase;letter-spacing:.05em;margin:0 0 20px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line);margin-top:54px}
+.facts div{padding:20px 22px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts b{display:block;font:400 26px/1.1 var(--serif);margin-bottom:6px}
+.facts span{font:500 10.5px/1.4 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+.intro-img{position:relative;height:480px;border-radius:var(--r);overflow:hidden;background:#8a8 center/cover}
+.intro-img figcaption,.cap{position:absolute;left:14px;bottom:12px;font:500 10px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+
+/* prelaunch strip */
+.prestrip{background:var(--brass);color:#1b1a16}
+.prestrip .wrap{display:flex;gap:16px;align-items:center;justify-content:space-between;padding-top:13px;padding-bottom:13px;font-size:13.5px}
+.prestrip b{font-weight:500;letter-spacing:.18em;text-transform:uppercase;font-size:11px}
+.prestrip a{font-weight:500;font-size:12.5px;text-underline-offset:3px}
+
+/* the brief */
+.brief{padding:90px 0 100px}
+.headline{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:46px 0 10px;border-top:1px solid var(--line-d)}
+.headline div{padding:26px 24px 0 0}
+.headline b{display:block;font:400 clamp(34px,3.8vw,52px)/1 var(--serif);margin-bottom:12px}
+.headline span{display:block;font:500 10.5px/1.5 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--brass-l)}
+.headline em{display:block;font-style:normal;font-size:13px;opacity:.7;margin-top:8px;max-width:220px}
+.toc{display:grid;grid-template-columns:repeat(3,1fr);gap:0 40px;margin-top:70px;counter-reset:t}
+.toc a{display:grid;grid-template-columns:44px 1fr;padding:16px 0;border-top:1px solid var(--line-d);text-decoration:none;align-items:baseline}
+.toc a i{font:italic 400 18px var(--serif);color:var(--brass-l)}
+.toc a span{font:400 15px/1.3 var(--serif);text-transform:uppercase;letter-spacing:.08em}
+.toc a small{display:block;font:300 13px var(--sans);text-transform:none;letter-spacing:0;opacity:.65;margin-top:4px}
+.toc a:hover span{color:var(--brass-l)}
+
+/* heritage / timeline */
+.timeline{position:relative;margin:10px 0 0;padding:0;list-style:none}
+.timeline:before{content:"";position:absolute;left:68px;top:8px;bottom:8px;width:1px;background:var(--line)}
+.timeline li{display:grid;grid-template-columns:68px 1fr;gap:28px;padding:0 0 26px;position:relative}
+.timeline li:after{content:"";position:absolute;left:64px;top:9px;width:9px;height:9px;border-radius:50%;background:var(--paper);box-shadow:inset 0 0 0 1.5px var(--brass)}
+.timeline li.now:after{background:var(--brass)}
+.timeline b{font:400 17px/1.4 var(--serif);text-align:right;padding-right:12px}
+.timeline p{margin:0;font-size:15px}
+.timeline p strong{display:block;font:400 15px/1.4 var(--serif);text-transform:uppercase;letter-spacing:.07em;margin-bottom:2px}
+.mosaic{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:210px;gap:10px}
+.mosaic figure{margin:0;position:relative;border-radius:var(--r);overflow:hidden;background:#cfc5b4 center/cover}
+.mosaic figure.tall{grid-row:span 2}
+.detail-note{margin-top:14px}
+.m3d{display:grid;grid-template-columns:1.3fr 1fr;gap:0;margin-top:70px;background:var(--forest);color:var(--stone);border-radius:6px;overflow:hidden}
+.m3d .pic{min-height:340px;background:#405 center/cover;position:relative}
+.m3d .txt{padding:44px 44px 40px;display:flex;flex-direction:column;justify-content:center}
+.m3d h3{margin:12px 0 14px;font-size:26px}
+
+/* why buxton */
+.reasons{display:grid;grid-template-columns:repeat(2,1fr);gap:0 56px;margin-top:10px}
+.reason{display:grid;grid-template-columns:52px 1fr;padding:24px 0;border-top:1px solid var(--line-d)}
+.reason i{font:italic 400 22px/1 var(--serif);color:var(--brass-l)}
+.reason h3{font-size:17px;margin-bottom:8px}
+.reason p{margin:0;font-size:15px;opacity:.82}
+.triptych{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:10px;margin:50px 0 0}
+.triptych figure{margin:0;height:330px;position:relative;border-radius:var(--r);overflow:hidden;background:#333 center/cover}
+.perk{display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;margin-top:56px;padding:28px 32px;border:1px solid var(--brass);border-radius:6px}
+.perk .num{font-size:54px;color:var(--brass-l);line-height:1}
+.perk h3{font-size:17px;margin-bottom:6px}
+.perk p{margin:0;font-size:14.5px;opacity:.85}
+
+/* market charts */
+.chart-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:28px 28px 22px}
+.chart-card h3{font-size:15px;letter-spacing:.14em;margin-bottom:4px}
+.occ{display:grid;grid-template-columns:repeat(12,1fr);gap:7px;align-items:end;height:230px;margin:30px 0 8px;position:relative}
+.occ .b{position:relative;background:var(--sage);border-radius:2px 2px 0 0;height:0;transition:height 1s cubic-bezier(.2,.7,.2,1)}
+.occ .b.hi{background:var(--forest)}
+.occ .b span{position:absolute;top:-19px;left:50%;transform:translateX(-50%);font:500 10.5px var(--sans);color:var(--mute)}
+.occ .line{position:absolute;left:0;right:0;border-top:1.5px dashed var(--brass);z-index:2}
+.occ .line em{position:absolute;right:0;top:-20px;font:500 10px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--brass);font-style:normal;background:var(--card);padding:0 4px}
+.legend{display:flex;gap:22px;margin-top:18px;font:500 10px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.legend .lk{width:22px;border-top:1.5px dashed var(--brass)}
+.legend .sw{width:10px;height:10px;background:var(--forest);border-radius:1px}
+.occx{display:grid;grid-template-columns:repeat(12,1fr);gap:7px;text-align:center;font:500 10.5px var(--sans);color:var(--mute)}
+.rng{margin:30px 0 8px}
+.rng h4{font:400 15px var(--serif);text-transform:uppercase;letter-spacing:.08em;margin:0 0 30px}
+.rng h4 small{font:300 12px var(--sans);text-transform:none;letter-spacing:0;color:var(--mute);margin-left:8px}
+.track{position:relative;height:4px;background:#e2dacd;border-radius:3px;margin:0 6px 52px}
+.track .iqr{position:absolute;top:0;bottom:0;background:var(--sage);border-radius:3px}
+.track .t{position:absolute;top:-22px;transform:translateX(-50%);font:500 10.5px var(--sans);color:var(--mute);white-space:nowrap}
+.track .t:after{content:"";position:absolute;left:50%;top:17px;width:1px;height:9px;background:#b8ad9b}
+.track .t.md{color:var(--ink);font-weight:600}
+.track .g{position:absolute;top:-6px;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:var(--brass);box-shadow:0 0 0 3px var(--card)}
+.track .g.l{background:var(--forest)}
+.track .g em{position:absolute;top:22px;left:50%;transform:translateX(-50%);font:500 11px var(--sans);font-style:normal;white-space:nowrap;color:var(--ink)}
+.src{font-size:12px;color:var(--mute);margin-top:12px}
+
+/* returns */
+.types{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.type{border:1px solid var(--line-d);border-radius:6px;padding:30px 30px 24px}
+.type h3{font-size:22px}
+.type .sz{font-size:13px;opacity:.6;margin:4px 0 20px}
+.type dl{margin:0;display:grid;grid-template-columns:1fr auto}
+.type dt,.type dd{margin:0;padding:11px 0;border-top:1px solid var(--line-d)}
+.type dt{font:500 10.5px/1.9 var(--sans);letter-spacing:.2em;text-transform:uppercase;opacity:.75}
+.type dd{font:400 19px var(--serif);text-align:right}
+.type dt.k{color:var(--brass-l);opacity:1}
+.type dd.k{font-size:32px}
+.type .fine{font-size:12.5px;opacity:.6;margin:12px 0 0}
+
+.calc{margin-top:70px;background:var(--card);color:var(--ink);border-radius:6px;padding:36px 36px 30px}
+.calc .ctl{display:grid;grid-template-columns:1.1fr 1fr;gap:34px;align-items:end;margin:26px 0 30px}
+.calc label{display:block;font:500 10.5px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--mute);margin-bottom:10px}
+.calc select{width:100%;appearance:none;-webkit-appearance:none;border:1px solid var(--line);background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231c241e' stroke-width='1.6'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") right 12px center/16px no-repeat;border-radius:4px;padding:13px 40px 13px 14px;font:400 15px var(--sans);color:var(--ink)}
+.occval{display:flex;justify-content:space-between;align-items:baseline}
+.occval b{font:400 30px var(--serif)}
+.occval span{font-size:12.5px;color:var(--mute)}
+input[type=range]{width:100%;appearance:none;-webkit-appearance:none;height:4px;border-radius:3px;background:linear-gradient(90deg,var(--forest) var(--p,50%),#ddd3c4 var(--p,50%));margin:14px 0 6px}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:50%;background:var(--brass);border:3px solid #fff;box-shadow:0 1px 6px rgba(0,0,0,.25)}
+input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--brass);border:3px solid #fff}
+.ticks{display:flex;justify-content:space-between;font-size:11px;color:var(--mute)}
+.wf{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;align-items:end;height:250px;margin-top:20px;position:relative}
+.wf .c{position:relative;height:100%}
+.wf .bar{position:absolute;left:0;right:0;border-radius:2px;transition:all .6s cubic-bezier(.2,.7,.2,1)}
+.wf .bar.g{background:var(--forest)}
+.wf .bar.cost{background:#c9b49a}
+.wf .bar.cost.f{background:var(--brass)}
+.wf .bar.n{background:var(--forest3)}
+.wf .v{position:absolute;left:0;right:0;text-align:center;font:400 14px var(--serif);transition:all .6s cubic-bezier(.2,.7,.2,1)}
+.wfx{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;margin-top:10px}
+.wfx div{font:500 9.5px/1.45 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.wfx .shl{display:none}
+.wfx div small{display:block;font:300 11.5px/1.35 var(--sans);letter-spacing:0;text-transform:none;margin-top:3px}
+.calc-out{display:grid;grid-template-columns:repeat(4,1fr);margin-top:30px;border-top:1px solid var(--line)}
+.calc-out div{padding:18px 18px 4px 0}
+.calc-out b{display:block;font:400 30px/1.1 var(--serif)}
+.calc-out b.hl{color:var(--forest)}
+.calc .small{color:var(--mute)}
+.calc-out span{font:500 10px/1.5 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+.stress{margin-top:60px}
+.stress table{width:100%;border-collapse:collapse;margin-top:18px}
+.stress th,.stress td{padding:12px 10px;border-top:1px solid var(--line-d);text-align:right;font-weight:300}
+.stress th:first-child,.stress td:first-child{text-align:left}
+.stress thead th{font:500 10px/1.4 var(--sans);letter-spacing:.18em;text-transform:uppercase;opacity:.7;border-top:0}
+.stress td{font:400 17px var(--serif)}
+.stress tr.base td{color:var(--brass-l)}
+.stress td small{display:block;font:300 11.5px var(--sans);opacity:.6}
+
+/* long let */
+.versus{display:flex;flex-direction:column;gap:22px;margin-top:10px}
+.vs-row .lab{display:flex;justify-content:space-between;font:500 10.5px/1.5 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--mute);margin-bottom:8px}
+.vs-row .lab span:last-child{letter-spacing:0;text-transform:none;font-weight:300;font-size:12.5px}
+.vs-row .bar{display:flex;align-items:center;gap:14px}
+.vs-row .bar i{display:block;height:34px;border-radius:2px;width:0;transition:width 1.2s cubic-bezier(.2,.7,.2,1)}
+.vs-row .bar b{font:400 24px var(--serif);white-space:nowrap}
+.x2{font:italic 400 clamp(80px,10vw,130px)/1 var(--serif);color:var(--brass)}
+
+/* operator */
+.op{display:grid;grid-template-columns:.8fr 1.2fr;gap:0;border-radius:6px;overflow:hidden;background:var(--forest2)}
+.op .pic{background:#555 center/cover;min-height:560px;position:relative}
+.op .pic q{position:absolute;left:28px;right:28px;bottom:30px;font:italic 400 24px/1.3 var(--serif);color:#fff;quotes:"\201C" "\201D";text-shadow:0 2px 16px rgba(0,0,0,.5)}
+.op .txt{padding:46px 46px 40px}
+.birch{width:180px;color:var(--stone);margin-bottom:26px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:28px 0}
+.stats div{border:1px solid var(--line-d);border-radius:4px;padding:14px 14px 12px}
+.stats b{display:block;font:400 24px var(--serif)}
+.stats span{font-size:11.5px;opacity:.7;line-height:1.35;display:block;margin-top:4px}
+.svc{display:grid;grid-template-columns:1.2fr .8fr;gap:30px}
+.svc ul{list-style:none;margin:0;padding:0}
+.svc li{display:flex;gap:10px;font-size:14px;padding:6px 0}
+.svc li svg{flex:none;margin-top:3px;width:14px;height:14px;stroke:var(--brass-l);fill:none;stroke-width:2}
+.terms{border:1px solid var(--brass);border-radius:4px;padding:18px}
+.terms b{font:400 30px var(--serif);display:block}
+.terms p{font-size:13px;margin:8px 0 0;opacity:.85}
+
+/* apartments */
+.cgis{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-bottom:56px}
+.cgis figure{margin:0}
+.cgis .im{height:340px;border-radius:6px;background:#ccc center/cover;position:relative}
+.cgis figcaption{display:flex;justify-content:space-between;align-items:baseline;padding:16px 2px 0}
+.cgis figcaption h3{font-size:20px}
+.cgis figcaption span{font-size:13px;color:var(--mute)}
+.filt{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:18px}
+.filt button{border:1px solid var(--line);background:transparent;border-radius:100px;padding:9px 16px;font:500 11px var(--sans);letter-spacing:.14em;text-transform:uppercase}
+.filt button.on{background:var(--forest);border-color:var(--forest);color:var(--stone)}
+.units{width:100%;border-collapse:collapse}
+.units th{font:500 10px/1.4 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--mute);text-align:right;padding:0 12px 12px}
+.units th:first-child,.units td:first-child{text-align:left}
+.units td{padding:12px 12px;border-top:1px solid var(--line);text-align:right;font-size:14.5px;vertical-align:middle}
+.units td.n{font:400 19px var(--serif)}
+.units td.y{font:400 18px var(--serif);color:var(--forest)}
+.units td.p{font:400 17px var(--serif)}
+.units tr:hover td{background:rgba(185,138,94,.07)}
+.units .ask{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:100px;padding:7px 13px;font:500 11px var(--sans);text-decoration:none;white-space:nowrap;background:#fff}
+.units .ask:hover{border-color:var(--forest)}
+.units .tp{display:block;font:300 12px/1.3 var(--sans);color:var(--mute);margin-top:2px}
+.units td.n{line-height:1.2}
+.totals{display:flex;flex-wrap:wrap;gap:34px;margin-top:26px;padding-top:22px;border-top:1px solid var(--ink)}
+.totals div b{font:400 24px var(--serif);display:block}
+.totals div span{font:500 10px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+
+/* next steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:s;margin-top:10px}
+.step{padding:24px 24px 0 0;border-top:1px solid var(--line-d);position:relative}
+.step:before{counter-increment:s;content:counter(s,upper-roman);font:italic 400 26px var(--serif);color:var(--brass-l);display:block;margin-bottom:14px}
+.step h3{font-size:16px;margin-bottom:8px}
+.step p{font-size:14px;opacity:.8}
+.faqs{margin-top:80px;display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
+details{border-top:1px solid var(--line-d)}
+details:last-child{border-bottom:1px solid var(--line-d)}
+summary{list-style:none;cursor:pointer;padding:18px 36px 18px 0;position:relative;font:400 16px/1.35 var(--serif)}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:4px;top:14px;font:300 24px var(--sans);color:var(--brass-l);transition:transform .25s}
+details[open] summary:after{transform:rotate(45deg)}
+details p{font-size:14.5px;opacity:.82;padding:0 30px 10px 0}
+.close{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center;margin-top:90px;padding-top:70px;border-top:1px solid var(--line-d)}
+.close h2{margin:14px 0 20px}
+.closecard{display:flex;gap:18px;align-items:center}
+.closecard .av{width:84px;height:84px}
+.closecard b{font:400 20px var(--serif);display:block}
+.closecard span{font-size:13px;opacity:.7;display:block;margin-bottom:10px}
+.closecard a{display:block;font-size:14px;text-decoration:none;opacity:.9}
+.ctas{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.tp{display:inline-flex;align-items:center;gap:10px;margin-top:30px;text-decoration:none;font-size:13px;opacity:.85}
+.tp .st{display:inline-flex;gap:2px}
+.tp .st i{width:16px;height:16px;background:#00b67a;display:grid;place-items:center}
+.tp .st i svg{width:11px;height:11px;fill:#fff}
+
+/* references */
+.refs{padding:70px 0 40px}
+.refs ul{columns:2;column-gap:48px;padding:0;margin:20px 0 0;list-style:none}
+.refs li{font-size:13px;padding:5px 0;break-inside:avoid;color:var(--mute)}
+.refs li b{font-weight:500;color:var(--ink)}
+.notice{font-size:12px;color:var(--mute);line-height:1.6;margin-top:36px;padding-top:24px;border-top:1px solid var(--line)}
+footer{background:var(--forest);color:var(--stone);padding:54px 0 40px;text-align:center}
+footer .lg{width:180px;margin:0 auto 28px;color:var(--stone)}
+footer .fl{display:flex;justify-content:center;gap:26px;align-items:center;font:500 10px var(--sans);letter-spacing:.2em;text-transform:uppercase;opacity:.7}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .9s ease,transform .9s ease}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+
+/* mobile dock */
+.dock{position:fixed;left:12px;right:12px;bottom:12px;z-index:45;display:none;gap:8px;padding:8px;background:var(--forest);border-radius:100px;box-shadow:0 10px 30px rgba(0,0,0,.25);transform:translateY(120%);transition:transform .4s}
+.dock.on{transform:none}
+.dock a{flex:1;text-align:center;padding:12px 6px;border-radius:100px;font:500 11.5px var(--sans);letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:var(--stone)}
+.dock a.wa{background:var(--brass);color:#1b1a16}
+
+@media(max-width:960px){
+  .intro .top,.grid2,.m3d,.op,.faqs,.close,.svc{grid-template-columns:1fr}
+  .intro-img{height:360px}
+  .headline{grid-template-columns:1fr 1fr;row-gap:20px}
+  .toc{grid-template-columns:1fr 1fr}
+  .reasons{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr;row-gap:20px}
+  .op .pic{min-height:420px}
+  .calc .ctl{grid-template-columns:1fr}
+  .calc-out{grid-template-columns:1fr 1fr}
+}
+@media(max-width:640px){
+  body{font-size:15.5px}
+  .wrap{padding:0 20px}
+  section.band{padding:72px 0}
+  .chhead{grid-template-columns:1fr;gap:6px;margin-bottom:36px}
+  .chno{font-size:48px}
+  .facts{grid-template-columns:1fr 1fr}
+  .facts b{font-size:21px}
+  .toc{grid-template-columns:1fr}
+  .types,.cgis{grid-template-columns:1fr}
+  .triptych{grid-template-columns:1fr}
+  .triptych figure{height:220px}
+  .mosaic{grid-auto-rows:160px}
+  .hdr .agent span span,.hdr .agent b{display:none}
+  .hdr .sep{display:none}
+  .acard{left:12px;right:12px;width:auto;top:60px}
+  .calc{padding:24px 18px 20px}
+  .wf{gap:5px;height:210px}.wfx{gap:5px}
+  .wf .v{font-size:11px}
+  .wfx div{font-size:8.5px;letter-spacing:.08em}
+  .wfx .shl{display:none}
+.wfx div small{display:none}
+  .units thead{display:none}
+  .units tr{display:grid;grid-template-columns:1fr auto;column-gap:12px;padding:14px 0;border-top:1px solid var(--line)}
+  .units td{border:0;padding:2px 0;text-align:left}
+  .units td.hm{display:none}
+  .units td.n{order:1}.units td.p{order:2;text-align:right}.units td.ne{order:3}.units td.y{order:4;text-align:right}.units td.a{order:5;grid-column:1/-1;padding-top:10px}
+  .units td.ne:before,.units td.y:before{display:block;font:500 9.5px/1.6 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+  .units td.ne:before{content:'Net a year'}.units td.y:before{content:'Net yield'}
+  .units td.ne{padding-top:8px}.units td.y{padding-top:8px}
+  .occ .b span{font-size:8.5px;top:-16px}
+  .wf .v{font-size:9.5px}
+  .wfx div{font-size:8.5px;letter-spacing:.06em}
+  .wfx .lgl{display:none}.wfx .shl{display:inline}
+  .track .t{font-size:9.5px}
+  .steps{grid-template-columns:1fr}
+  .stats b{font-size:20px}
+  .op .txt,.m3d .txt{padding:30px 24px}
+  .refs ul{columns:1}
+  .dock{display:flex}
+  .cv-foot{flex-direction:column;align-items:flex-start}
+  .cv-agent{text-align:left;flex-direction:row-reverse}
+  .perk{grid-template-columns:1fr;gap:10px;padding:22px}
+  .stress td{font-size:15px}.stress th,.stress td{padding:10px 4px}
+  .prestrip .wrap{flex-direction:column;align-items:flex-start;gap:6px}
+}
+</style>
+</head>
+<body>
+
+<!-- ================= COVER ================= -->
+<section id="cover" aria-label="Cover" style="background-image:url(assets/img/cover.webp)">
+  <div class="cv-top"><span id="cvFor">Investment report</span><span class="pl"><i></i>Private pre-launch</span></div>
+  <div class="cv-mid">
+    <div class="kick">The short let investment</div>
+    <div class="lg" role="img" aria-label="The Grove, Buxton" data-logo="grove"></div>
+    <p>Seventeen holiday apartments in a Grade II listed coaching hotel at the heart of England's highest market town. Each one fully managed by Birch Stays, from the day it completes.</p>
+    <button class="btn" id="enter">Open the report<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+  </div>
+  <div class="cv-foot">
+    <span class="logo-brik" role="img" aria-label="BRIK Studios"></span>
+    <div class="cv-agent"><div><div data-a="line">Charlie Baxter, Co-founder and Sales Director</div><a data-a="tel" href="tel:+447353164480">07353 164480</a> &nbsp; <a data-a="mail" href="mailto:charlie@brik-studios.com">charlie@brik-studios.com</a></div><div class="av" data-a="pic"></div></div>
+  </div>
+</section>
+
+<!-- ================= HEADER ================= -->
+<header class="hdr"><div class="wrap">
+  <span class="logo-brik" role="img" aria-label="BRIK Studios" style="color:var(--ink)"></span>
+  <span class="sep"></span>
+  <div class="lg" data-logo="grove" role="img" aria-label="The Grove"></div>
+  <div class="grow"></div>
+  <div class="agentwrap">
+    <button class="agent" id="agentBtn" aria-expanded="false" aria-controls="acard"><span class="av" data-a="pic"></span><span><b data-a="name">Charlie Baxter</b><span data-a="role">Co-founder and Sales Director</span></span></button>
+    <div class="acard" id="acard" role="dialog" aria-label="Your contact">
+      <div class="ah"><div class="av" data-a="pic"></div><div><b data-a="name">Charlie Baxter</b><span data-a="role2">Co-founder and Sales Director, BRIK Studios</span></div></div>
+      <p data-a="cred">BSc (Hons) Investment and Financial Risk Management, Cass Business School. Ten years in property.</p>
+      <p>I've picked The Grove out for you personally. Message me any time and I'll come straight back to you.</p>
+      <div class="abtns"><a class="wa" data-a="wa" href="#" target="_blank" rel="noopener">WhatsApp</a><a data-a="tel" href="tel:+447353164480">Call</a><a data-a="mail" href="mailto:charlie@brik-studios.com">Email</a></div>
+    </div>
+  </div>
+</div></header>
+
+<div class="prestrip"><div class="wrap"><span><b>Private pre-launch</b> &nbsp; You're early: The Grove isn't on the open market yet.</span><a href="#apartments">See the seventeen apartments</a></div></div>
+
+<nav class="rail" id="rail" aria-label="Chapters"></nav>
+
+<main>
+<!-- ================= INTRO ================= -->
+<section class="intro" id="top"><div class="wrap">
+  <div class="top">
+    <div>
+      <div class="kick" id="introFor">Investment report · December 2026</div>
+      <div class="lg" data-logo="grove" aria-hidden="true"></div>
+      <h1>Seventeen holiday apartments. Each one fully managed.</h1>
+      <p class="lede">The Grove has stood on the corner of Terrace Road and Grove Parade since about 1770. It was Buxton's coffee house, then its coaching inn, then one of its best-loved hotels. Closed since 2013, it returns in the second quarter of 2027 as seventeen apartments, each designed, furnished and run as a premium holiday let.</p>
+    </div>
+    <figure class="intro-img" style="margin:0;background-image:url(assets/img/column.webp)"><figcaption>Buxton, the Georgian spa town</figcaption></figure>
+  </div>
+  <div class="facts">
+    <div><b>Q2 2027</b><span>Completion target</span></div>
+    <div><b>17</b><span>6 one bed · 11 two bed</span></div>
+    <div><b>Grade II</b><span>Listed, est. c.1770</span></div>
+    <div><b>£161,000</b><span>Prices from</span></div>
+    <div><b>Up to 13.4%</b><span>Projected net yield</span></div>
+    <div><b>Birch Stays</b><span>Operator, from handover</span></div>
+  </div>
+</div></section>
+
+<svg class="canopy" viewBox="0 0 1600 96" preserveAspectRatio="none" aria-hidden="true" id="canopy1"></svg>
+
+<!-- ================= THE BRIEF ================= -->
+<section class="brief dark" id="brief"><div class="wrap">
+  <div class="kick">The brief</div>
+  <h2 style="margin-top:14px;max-width:820px">An income home, not just a home.</h2>
+  <p class="lede" style="margin-top:22px;opacity:.85">Every apartment at The Grove is designed, furnished and positioned to trade as a premium holiday let. Birch Stays' revised appraisal, built on live High Peak market data, projects net yields of 11.0% to 13.4% at 75% occupancy, the level the local market already reaches through spring and summer.</p>
+  <div class="headline">
+    <div><b class="num" data-count="29179" data-pre="£">£29,179</b><span>Two bed, net a year</span><em>From £49,731 of bookings at £165 a night</em></div>
+    <div><b class="num" data-count="21047" data-pre="£">£21,047</b><span>One bed, net a year</span><em>From £38,781 of bookings at £125 a night</em></div>
+    <div><b class="num">13.4%</b><span>Projected net yield, up to</span><em>After the Birch Stays fee, cleaning, linen, consumables, reserve and fixed costs</em></div>
+    <div><b class="num">75%</b><span>Occupancy assumed</span><em>Against a High Peak average of 68% and a summer peak of 78%</em></div>
+  </div>
+  <div class="toc" id="toc"></div>
+</div></section>
+
+<!-- ================= I THE GROVE ================= -->
+<section class="band" id="building" data-ch="I" data-title="The Grove" data-sub="Two and a half centuries on Terrace Road"><div class="wrap">
+  <div class="chhead rv"><div class="chno">I</div><div><span class="kick">The building</span><h2>Buxton, restored.</h2></div></div>
+  <div class="grid2">
+    <div class="rv">
+      <p class="lede">A listed landmark on the corner of Terrace Road and Grove Parade, opposite The Slopes and a short walk from The Crescent, the Opera House and Pavilion Gardens. The panelled entrance, staircase, fireplaces and sash windows stay. The apartments sit on the three floors above the shops of Grove Parade.</p>
+      <ol class="timeline" style="margin-top:38px">
+        <li><b>c.1770</b><p><strong>The Grove Coffee House</strong>Opens at the heart of the growing spa town.</p></li>
+        <li><b>1802</b><p><strong>Coaching inn</strong>Becomes Buxton's major coaching inn.</p></li>
+        <li><b>1883</b><p><strong>The face we know</strong>The ornate cast iron canopy, the shopfronts and the wreathed arch lettered GROVE HOTEL.</p></li>
+        <li><b>1970</b><p><strong>Grade II listed</strong>Goes on to be one of Buxton's best-loved hotels.</p></li>
+        <li><b>2013</b><p><strong>Doors close</strong>The hotel closes in August 2013.</p></li>
+        <li class="now"><b>2027</b><p><strong>The next chapter</strong>Seventeen apartments, completion targeted for the second quarter, with Birch Stays taking bookings from handover.</p></li>
+      </ol>
+    </div>
+    <div class="rv">
+      <div class="mosaic">
+        <figure class="tall" style="background-image:url(assets/img/stair.webp)"><span class="cap">The original staircase</span></figure>
+        <figure style="background-image:url(assets/img/glass.webp);background-position:center 40%"><span class="cap">Stained glass</span></figure>
+        <figure style="background-image:url(assets/img/skylight.webp)"><span class="cap">Lantern rooflight</span></figure>
+        <figure style="background-image:url(assets/img/view.webp);background-position:center 60%"><span class="cap">The view to The Crescent</span></figure>
+        <figure style="background-image:url(assets/img/view2.webp);background-position:center 55%"><span class="cap">Over Terrace Road</span></figure>
+      </div>
+      <p class="small detail-note">Photographs taken on site in November 2026, during the works.</p>
+    </div>
+  </div>
+  <div class="m3d rv">
+    <div class="pic" style="background-image:url(assets/img/m3d-corner.webp)"><span class="cap">3D model · Terrace Road corner</span></div>
+    <div class="txt">
+      <span class="kick">See it in 3D</span>
+      <h3>Walk the building before it opens.</h3>
+      <p style="opacity:.85">Every apartment is in our 3D model of The Grove and the streets around it. Go floor by floor, look out of the windows, and find the one you want.</p>
+      <div class="ctas"><a class="btn" href="../" target="_blank" rel="noopener">Open the 3D model<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn ghost" data-a="wa3d" href="#" target="_blank" rel="noopener">Book a guided tour</a></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- ================= II WHY BUXTON ================= -->
+<section class="band dark" id="buxton" data-ch="II" data-title="Why Buxton" data-sub="Why short stays work here"><div class="wrap">
+  <div class="chhead rv"><div class="chno">II</div><div><span class="kick">Demand</span><h2>Why short stays work in Buxton.</h2></div></div>
+  <div class="grid2">
+    <p class="lede rv" style="opacity:.88">Buxton draws visitors all year: walkers and cyclists for the Peak District, couples for the spa, audiences for the Opera House, and city escapees an hour from Manchester. England's highest market town is a Georgian spa town ringed on three sides by the National Park. The Grove sits at the centre of all of it.</p>
+    <div class="reasons rv" style="grid-template-columns:1fr;margin:0">
+      <div class="reason"><i>01</i><div><h3>The Peak District on the doorstep</h3><p>Woodland, moorland, limestone dales and reservoirs start at the edge of town. You can be on open hillside in under half an hour from the front door.</p></div></div>
+      <div class="reason"><i>02</i><div><h3>A five star thermal spa next door</h3><p>The Crescent, now Champneys' seventh UK spa, is a short walk from The Grove.</p></div></div>
+      <div class="reason"><i>03</i><div><h3>Culture and a Georgian town centre</h3><p>The Edwardian Opera House, Pavilion Gardens and independent streets, all within a few minutes on foot.</p></div></div>
+      <div class="reason"><i>04</i><div><h3>Direct trains to Manchester</h3><p>Buxton station is minutes away, with direct services to Manchester Piccadilly.</p></div></div>
+    </div>
+  </div>
+  <div class="triptych rv">
+    <figure style="background-image:url(assets/img/peak.webp)"><span class="cap">The Peak District National Park</span></figure>
+    <figure style="background-image:url(assets/img/crescent.webp)"><span class="cap">The Crescent and the Devonshire Dome</span></figure>
+    <figure style="background-image:url(assets/img/pavilion.webp)"><span class="cap">Pavilion Gardens</span></figure>
+  </div>
+  <div class="perk rv">
+    <div class="num">10%</div>
+    <div><h3>A five star neighbour, with a resident's welcome</h3><p>Champneys Buxton Crescent, across the road, has confirmed 10% off its best available rate and 10% off all food and drink for residents of The Grove, with 10% off gym membership planned when its new leisure club opens (expected mid 2027).</p></div>
+  </div>
+</div></section>
+
+<!-- ================= III THE MARKET ================= -->
+<section class="band" id="market" data-ch="III" data-title="The market" data-sub="Occupancy and nightly rates"><div class="wrap">
+  <div class="chhead rv"><div class="chno">III</div><div><span class="kick">The market</span><h2>Priced inside the market. Built to outperform it.</h2></div></div>
+  <div class="grid2">
+    <div class="chart-card rv">
+      <h3>High Peak occupancy, last 12 months</h3>
+      <p class="small" style="margin:0">Average 68%. The market already ran at 75% or above in July and August.</p>
+      <div class="legend"><span><i class="lk"></i>The Grove assumes 75%</span><span><i class="sw"></i>Months at 75% or above</span></div>
+      <div class="occ" id="occ"></div>
+      <div class="occx" id="occx"></div>
+      <p class="src">Nov 2025 to Oct 2026, all listings. Source: PriceLabs High Peak neighbourhood data, pulled 25 November 2026.</p>
+    </div>
+    <div class="chart-card rv">
+      <h3>Nightly rates, High Peak short lets</h3>
+      <p class="small" style="margin:0">The Grove is pitched between the market median and the 75th percentile: new, design-led, town centre homes, without relying on top of market rates.</p>
+      <div class="rng" id="rng"></div>
+      <p class="src">Ticks mark the 25th, median, 75th and 90th percentiles; the shaded band runs from the 25th to the 75th. Source: PriceLabs, 25 November 2026.</p>
+    </div>
+  </div>
+  <p class="lede rv" style="margin-top:46px">New town centre flats, run by one operator to one standard, are expected to sit at or above the market. The base case in this report assumes 75%, which is the level Buxton already reaches through spring and summer. Chapter IV tests it from 60% to 80%.</p>
+</div></section>
+
+<!-- ================= IV RETURNS ================= -->
+<section class="band dark" id="returns" data-ch="IV" data-title="Returns" data-sub="What your apartment can earn"><div class="wrap">
+  <div class="chhead rv"><div class="chno">IV</div><div><span class="kick">Projected returns</span><h2>What your apartment can earn.</h2></div></div>
+  <p class="lede rv" style="opacity:.85;margin-bottom:40px">Two examples at 75% occupancy (274 nights a year) and an average stay of three nights. Net income is after the Birch Stays management fee and VAT, cleaning, linen, guest consumables, a furniture reserve and fixed costs.</p>
+  <div class="types rv">
+    <div class="type"><h3>One bed</h3><div class="sz">398 to 455 sq ft</div><dl>
+      <dt>Nightly rate</dt><dd>£125</dd><dt>Bookings a year</dt><dd>£38,781</dd><dt class="k">Net income a year</dt><dd class="k">£21,047</dd><dt>Net a month</dt><dd>£1,754</dd><dt class="k">Net yield</dt><dd>11.6% to 13.1%</dd></dl>
+      <p class="fine">Larger one beds of 600 sq ft plus are let at £140 a night, projecting £24,209 net a year.</p></div>
+    <div class="type"><h3>Two bed</h3><div class="sz">665 to 770 sq ft</div><dl>
+      <dt>Nightly rate</dt><dd>£165</dd><dt>Bookings a year</dt><dd>£49,731</dd><dt class="k">Net income a year</dt><dd class="k">£29,179</dd><dt>Net a month</dt><dd>£2,432</dd><dt class="k">Net yield</dt><dd>11.0% to 13.4%</dd></dl>
+      <p class="fine">Larger two beds of 860 sq ft plus are let at £195 a night, projecting £35,502 net a year.</p></div>
+  </div>
+
+  <div class="calc rv" id="calc">
+    <span class="kick">From booking to bank</span>
+    <h3 style="margin-top:10px">Pick an apartment. Move the occupancy.</h3>
+    <div class="ctl">
+      <div><label for="apt">Apartment</label><select id="apt"></select></div>
+      <div><label for="occR">Occupancy</label><div class="occval"><b id="occV">75%</b><span id="occN">274 nights · 91 stays a year</span></div>
+        <input type="range" id="occR" min="55" max="85" step="1" value="75" aria-label="Occupancy"><div class="ticks"><span>55%</span><span>Market average 68%</span><span>85%</span></div></div>
+    </div>
+    <div class="wf" id="wf"></div>
+    <div class="wfx" id="wfx"></div>
+    <div class="calc-out">
+      <div><b class="hl" id="oNet">£29,179</b><span>Net income a year</span></div>
+      <div><b id="oMon">£2,432</b><span>Net a month</span></div>
+      <div><b class="hl" id="oYld">12.7%</b><span>Net yield on price</span></div>
+      <div><b id="oGross">18.8%</b><span>Gross yield on price</span></div>
+    </div>
+    <p class="small" style="margin-top:16px">Annual figures. Owners assumed not VAT registered. Platform fees are charged to guests on top of the nightly rate. Before mortgage costs and income or corporation tax. Rates, stay length and costs held at the Birch Stays v4 appraisal.</p>
+  </div>
+
+  <div class="stress rv">
+    <span class="kick">Stress tested</span>
+    <h3 style="margin:10px 0 10px">Resilient at every level of demand.</h3>
+    <p style="opacity:.82;max-width:720px">Occupancy is the number that matters most, so we have tested it. At 65%, the cautious assumption in the Birch Stays appraisal and below the local market average, a two bed still nets £24,748 a year and a one bed £17,741. Each five points of occupancy moves net income by roughly £1,650 a year on a one bed and £2,200 on a two bed.</p>
+    <table><thead><tr><th>Occupancy</th><th>One bed</th><th>Two bed</th><th>Large one bed</th><th>Large two bed</th></tr></thead><tbody id="stressB"></tbody></table>
+  </div>
+</div></section>
+
+<!-- ================= V SHORT LET vs LONG LET ================= -->
+<section class="band" id="versus" data-ch="V" data-title="Short let v long let" data-sub="The same flat, let two ways"><div class="wrap">
+  <div class="chhead rv"><div class="chno">V</div><div><span class="kick">Short let against long let</span><h2>More than twice the income of a traditional let.</h2></div></div>
+  <div class="grid2">
+    <div class="rv">
+      <p class="lede">The same two bed apartment, let two ways. Even against the very top of today's Buxton rental market, holiday letting through Birch Stays is projected to return more than double, net of every operating cost.</p>
+      <div class="x2">2.1×</div>
+      <p class="small">The long let figure is gross, before letting fees, voids and landlord costs, so the true gap is wider still.</p>
+    </div>
+    <div class="versus rv" id="versusB">
+      <div class="vs-row"><div class="lab"><span>Long let, gross rent</span><span>£1,150 a month, top of the market for Buxton two beds</span></div><div class="bar"><i data-w="27.7" style="background:var(--sage)"></i><b>£13,800</b></div></div>
+      <div class="vs-row"><div class="lab"><span>Short let, net income</span><span>After management and running costs</span></div><div class="bar"><i data-w="58.7" style="background:var(--brass)"></i><b>£29,179</b></div></div>
+      <div class="vs-row"><div class="lab"><span>Short let, gross bookings</span><span>274 nights, 91 stays a year</span></div><div class="bar"><i data-w="100" style="background:var(--forest)"></i><b>£49,731</b></div></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- ================= VI OPERATOR ================= -->
+<section class="band dark" id="operator" data-ch="VI" data-title="The operator" data-sub="The Grove by Birch Stays"><div class="wrap">
+  <div class="chhead rv"><div class="chno">VI</div><div><span class="kick">The operator</span><h2>The Grove by Birch Stays.</h2></div></div>
+  <div class="op rv">
+    <div class="pic" style="background-image:url(assets/img/birch.webp)"><q>Your home, perfectly managed. Your time, completely yours.</q></div>
+    <div class="txt">
+      <div class="birch lg" data-logo="birch" role="img" aria-label="Birch Stays, designed holidays"></div>
+      <p style="opacity:.88">Birch Stays is a boutique operator dedicated to premium holiday homes. Every apartment is listed as The Grove by Birch Stays, with one design standard across the building: the consistency that lifts nightly rates and reviews. Owners stay completely hands off.</p>
+      <div class="stats">
+        <div><b>350+</b><span>Design-led holiday homes in the collection</span></div>
+        <div><b>10,000+</b><span>Trips hosted</span></div>
+        <div><b>UK</b><span>And abroad: the Alps, Mallorca, Barbados, Kenya</span></div>
+        <div><b>STAA</b><span>Certified members of the Short Term Accommodation Association</span></div>
+      </div>
+      <div class="svc">
+        <div><div class="kick" style="margin-bottom:10px">Fully managed, end to end</div><ul id="svcL"></ul></div>
+        <div class="terms"><div class="kick">The terms</div><b>15% <small style="font:300 14px var(--sans)">plus VAT</small></b><p>Management fee agreed for The Grove.</p><p>Six month initial term, then one month's notice.</p><p>No onboarding, admin or annual fees.</p><p>Owner discounts of up to 20% across the Birch collection.</p></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- ================= VII APARTMENTS ================= -->
+<section class="band" id="apartments" data-ch="VII" data-title="The apartments" data-sub="Choose your home at The Grove"><div class="wrap">
+  <div class="chhead rv"><div class="chno">VII</div><div><span class="kick">The apartments</span><h2>Choose your home at The Grove.</h2></div></div>
+  <div class="cgis rv">
+    <figure><div class="im" style="background-image:url(assets/img/cgi-one.webp)"><span class="cap">CGI · one bed</span></div><figcaption><h3>One bed</h3><span>6 apartments · 398 to 611 sq ft · from £125 a night</span></figcaption></figure>
+    <figure><div class="im" style="background-image:url(assets/img/cgi-two.webp)"><span class="cap">CGI · two bed</span></div><figcaption><h3>Two bed</h3><span>11 apartments · 665 to 920 sq ft · from £165 a night</span></figcaption></figure>
+  </div>
+  <p class="rv" style="max-width:720px">Seventeen apartments, sold individually, across the first, second and third floors. Each is finished to one design-led standard, so every guest arrives to something they cannot find elsewhere in town. Net income and yield below are at 75% occupancy.</p>
+  <div class="filt rv" id="filt"><button class="on" data-f="all">All 17</button><button data-f="First">First floor</button><button data-f="Second">Second floor</button><button data-f="Third">Third floor</button><button data-f="1">One bed</button><button data-f="2">Two bed</button></div>
+  <table class="units rv"><thead><tr><th>Apartment</th><th class="hm">Sq ft</th><th class="hm">Nightly</th><th>Net a year</th><th>Net yield</th><th>Price</th><th></th></tr></thead><tbody id="unitsB"></tbody></table>
+  <div class="totals rv"><div><b>17</b><span>Apartments</span></div><div><b>11,224</b><span>Sq ft in total</span></div><div><b>£161,000</b><span>Prices from</span></div><div><b>11.0% to 13.4%</b><span>Projected net yield</span></div></div>
+  <p class="small" style="margin-top:18px">Prices subject to contract and availability. Areas from the developer's schedule. Interior images are computer generated and indicative.</p>
+</div></section>
+
+<!-- ================= VIII NEXT STEPS ================= -->
+<section class="band dark" id="next" data-ch="VIII" data-title="Next steps" data-sub="How to secure yours"><div class="wrap">
+  <div class="chhead rv"><div class="chno">VIII</div><div><span class="kick">Next steps</span><h2>Own a share of Buxton's revival.</h2></div></div>
+  <div class="steps rv">
+    <div class="step"><h3>Talk it through</h3><p>A short call or a guided 3D tour with us. We'll take you through the building, the numbers and the appraisal for the apartment you like.</p></div>
+    <div class="step"><h3>Choose and reserve</h3><p>Pick your apartment and reserve it, so it comes off the market while the legal work starts.</p></div>
+    <div class="step"><h3>Exchange</h3><p>Your solicitor receives the contract pack: lease, planning and listed building consents, and building safety information.</p></div>
+    <div class="step"><h3>Complete and earn</h3><p>Completion is targeted for Q2 2027. Birch Stays is ready to take bookings from handover.</p></div>
+  </div>
+
+  <div class="faqs rv">
+    <div><span class="kick">Before you reserve</span><h3 style="margin-top:12px">The questions investors ask us most.</h3><p class="small" style="margin-top:14px">Can't see yours? Message us and we'll come straight back to you.</p></div>
+    <div>
+      <details><summary>Who runs the apartment day to day?</summary><p>Birch Stays, end to end: pricing, listings, guest messages, housekeeping, linen, maintenance and compliance, with a dedicated account manager. The fee agreed for The Grove is 15% plus VAT, on a six month initial term, then one month's notice. You don't need to live nearby.</p></details>
+      <details><summary>What are the figures based on?</summary><p>The Birch Stays revised short let appraisal (v4), with nightly rates of £125 to £195 set against PriceLabs High Peak market data pulled on 25 November 2026. The base case here is 75% occupancy. The appraisal's own cautious case is 65%, and chapter IV shows both.</p></details>
+      <details><summary>Do I need to register for VAT?</summary><p>Holiday lets are standard rated, but an owner of one or two apartments normally stays under the £90,000 VAT threshold and charges no VAT. The figures assume owners are not VAT registered. Take your own tax advice.</p></details>
+      <details><summary>Can I buy with a mortgage?</summary><p>Yes. Short let buyers usually use a holiday let mortgage, arranged in the months before completion. We can introduce you to our mortgage broker. The figures in this report are before mortgage costs.</p></details>
+      <details><summary>What is the tenure?</summary><p>Each apartment is sold on a 999-year lease. The service charge budget is being set with the managing agent and will be in the contract pack before you exchange.</p></details>
+      <details><summary>Is the building listed?</summary><p>Yes, Grade II, listed in 1970. Planning permission and listed building consent for the seventeen apartments are in place.</p></details>
+      <details><summary>When is completion?</summary><p>The second quarter of 2027. We'll keep you updated as the works progress, and you'll get notice to complete well ahead of the date.</p></details>
+    </div>
+  </div>
+
+  <div class="close rv">
+    <div>
+      <span class="kick">Private pre-launch</span>
+      <h2>Choose yours before The Grove goes public.</h2>
+      <p style="opacity:.85;max-width:560px">Seventeen apartments, sold one by one. Message me on WhatsApp or book a 20 minute 3D video tour, and I'll show you the apartments still available and the numbers for each.</p>
+      <div class="ctas"><a class="btn" data-a="wa" href="#" target="_blank" rel="noopener">WhatsApp me</a><a class="btn ghost" data-a="wa3d" href="#" target="_blank" rel="noopener">Book a 3D video tour</a></div>
+      <a class="tp" href="https://uk.trustpilot.com/review/brik-studios.com" target="_blank" rel="noopener"><span class="st" id="tpst"></span><span><b style="font-weight:500">Excellent</b> · TrustScore 4.8 out of 5 from 63 reviews on Trustpilot</span></a>
+    </div>
+    <div class="closecard"><div class="av" data-a="pic"></div><div><b data-a="name">Charlie Baxter</b><span data-a="role2">Co-founder and Sales Director, BRIK Studios</span><a data-a="tel" href="tel:+447353164480">07353 164480</a><a data-a="mail" href="mailto:charlie@brik-studios.com">charlie@brik-studios.com</a></div></div>
+  </div>
+</div></section>
+
+<!-- ================= REFERENCES ================= -->
+<section class="refs"><div class="wrap">
+  <span class="kick">References and sources</span>
+  <ul>
+    <li><b>Birch Stays</b> · The Grove short let appraisal, revision v4, November 2026</li>
+    <li><b>PriceLabs</b> · High Peak neighbourhood data, occupancy and nightly rates, pulled 25 November 2026</li>
+    <li><b>BRIK Studios</b> · The Grove price schedule, November 2026</li>
+    <li><b>BRIK Studios</b> · The Grove updated appraisal, November 2026 (rental evidence)</li>
+    <li><b>Historic England</b> · List entry 1257938, The Grove Hotel, Grade II</li>
+    <li><b>High Peak Borough Council</b> · Planning permission and listed building consent, October 2025</li>
+    <li><b>HMRC</b> · VAT Notice 709/3, hotels and holiday accommodation</li>
+    <li><b>Champneys Buxton Crescent</b> · Resident offer, confirmed December 2026</li>
+  </ul>
+  <p class="notice"><b style="font-weight:500">Important.</b> Figures are projections, not guarantees. They apply the costs and nightly rates of the Birch Stays revised short let appraisal (v4) at 75% occupancy, above that appraisal's base case of 65%, with market data from PriceLabs High Peak market data pulled 25 November 2026. Net income is after management fees, VAT on the management fee, a furniture reserve and running costs, but before mortgage costs and income or corporation tax. Actual returns depend on occupancy, rates, costs and local regulation. Prices are subject to contract and availability. Interior images are computer generated and indicative; 3D model views are illustrative. Buyers should take independent financial, tax and legal advice.</p>
+</div></section>
+</main>
+
+<footer>
+  <div class="lg" data-logo="grove" role="img" aria-label="The Grove, Buxton"></div>
+  <div class="fl"><span>Grove Parade · Terrace Road · Buxton SK17 6AJ</span></div>
+  <div class="fl" style="margin-top:26px"><span class="logo-brik" role="img" aria-label="BRIK Studios"></span><span>Placemaking · Property · Development</span></div>
+</footer>
+
+<div class="dock" id="dock"><a href="#apartments">Apartments</a><a class="wa" data-a="wa" href="#" target="_blank" rel="noopener">WhatsApp</a><a data-a="tel" href="tel:+447353164480">Call</a></div>
+
+<script>
+(function(){
+/* ---------------- logos (traced from the Grove brochure artwork) ---------------- */
+const LOGO={grove:`<svg xmlns="http://www.w3.org/2000/svg" viewBox="499.0 227.3 434.6 267.3" fill="currentColor"><path d="M638.95 359.28C656.26 355.54 674.74 343.70 674.74 321.67C674.74 304.80 660.96 294.73 637.88 294.73L612.27 294.73C609.96 291.63 606.58 289.15 601.74 287.58C591.04 284.14 581.11 289.76 573.94 297.60C573.06 296.98 572.14 296.41 571.16 295.89C569.26 294.76 567.03 293.86 564.47 293.36C564.30 293.32 564.14 293.27 563.97 293.23C563.67 293.15 563.39 293.14 563.11 293.15C562.17 293.03 561.21 292.95 560.18 292.95C545.75 292.95 530.74 303.84 519.01 322.81C507.76 341.00 501.04 364.46 501.04 385.58C501.04 407.64 512.28 422.46 529.00 422.46C538.93 422.46 546.85 417.24 552.52 406.94C552.75 406.53 553.13 406.30 553.59 406.30L553.69 406.30C554.16 406.33 554.57 406.61 554.75 407.04L560.98 421.93C561.11 422.25 561.43 422.46 561.78 422.46L562.14 422.46C562.54 422.46 562.89 422.19 562.98 421.81L572.79 382.57C575.54 371.28 577.67 365.99 583.78 362.51L583.79 362.51C584.05 362.36 584.21 362.08 584.21 361.79L584.21 361.43C584.21 360.97 583.83 360.59 583.35 360.59L553.23 360.59C552.75 360.59 552.36 360.97 552.36 361.43L552.36 361.79C552.36 362.08 552.51 362.34 552.76 362.50C557.02 365.15 558.60 367.79 558.60 372.26C558.60 374.84 558.07 378.17 557.02 382.17L554.88 390.19C551.39 404.56 542.63 413.85 532.56 413.85C523.19 413.85 518.64 406.52 518.64 391.43C518.64 373.06 523.38 350.05 531.01 331.39C539.49 310.63 550.25 298.72 560.54 298.72C560.88 298.72 561.23 298.74 561.58 298.77C561.81 298.89 562.07 299.00 562.36 299.07C565.36 299.78 567.95 300.89 570.12 302.34C569.29 303.51 568.51 304.70 567.80 305.89C563.18 313.63 554.22 335.22 567.87 339.39C578.22 342.55 583.19 330.97 584.17 322.89C585.20 314.43 583.06 306.94 578.26 301.47C581.74 297.66 585.90 294.69 590.58 293.30C597.28 291.31 606.10 294.16 609.31 300.74C612.50 307.28 610.60 316.37 609.53 323.18C609.48 323.47 609.48 323.74 609.51 324.00L590.76 398.70C588.03 409.92 585.35 415.17 575.79 418.70C575.46 418.82 575.23 419.14 575.23 419.48L575.23 419.84C575.23 420.30 575.62 420.68 576.10 420.68L609.01 420.68C609.49 420.68 609.88 420.30 609.88 419.84L609.88 419.48C609.88 419.16 609.68 418.86 609.38 418.72C604.87 416.64 603.11 414.06 603.11 409.54C603.11 406.90 603.75 403.70 604.86 399.09L613.92 363.19C614.05 362.65 614.55 362.28 615.12 362.28L618.10 362.28C651.05 364.52 632.71 402.62 646.76 419.30C657.17 431.67 670.49 426.23 670.49 426.23C670.97 426.23 671.36 425.85 671.36 425.38L671.36 425.03C671.36 424.68 671.15 424.38 670.82 424.25C661.92 420.77 652.08 412.83 651.76 381.85C651.65 372.12 647.25 365.09 638.72 361.52C637.96 361.21 637.97 360.53 637.99 360.33C638.01 360.13 638.13 359.45 638.95 359.28M578.15 322.48C577.74 325.65 577.01 330.03 574.43 332.22C567.93 337.74 566.47 328.23 567.32 323.58C568.35 317.95 570.84 311.74 574.45 306.36C577.68 310.53 578.99 316.08 578.15 322.48M620.42 356.33L617.21 356.33C616.83 356.33 616.48 356.16 616.24 355.87C616.00 355.58 615.92 355.21 616.01 354.85L629.42 301.59C629.55 301.05 630.05 300.67 630.62 300.67L634.31 300.67C649.64 300.67 657.97 307.12 657.97 320.96C657.97 345.39 638.52 356.33 620.42 356.33" fill-rule="nonzero"/><path d="M732.68 292.95C717.68 292.95 703.12 303.34 691.68 322.20C681.21 339.45 674.97 361.69 674.97 381.67C674.97 406.45 686.22 422.46 703.64 422.46C718.64 422.46 733.20 412.07 744.64 393.22C755.10 375.95 761.35 353.72 761.35 333.74C761.35 308.96 750.10 292.95 732.68 292.95M743.05 357.50C735.47 382.91 722.17 416.69 703.64 416.69C695.70 416.69 687.01 409.57 687.01 395.52C687.01 385.13 689.18 372.12 693.27 357.91C700.85 332.50 714.15 298.72 732.68 298.72C740.62 298.72 749.31 305.84 749.31 319.89C749.31 330.28 747.14 343.29 743.05 357.50" fill-rule="nonzero"/><path d="M858.53 296.69L858.53 296.69C858.84 296.56 859.04 296.25 859.04 295.93L859.04 295.57C859.04 295.11 858.65 294.73 858.17 294.73L830.55 294.73C830.08 294.73 829.68 295.11 829.68 295.57L829.68 295.93C829.68 296.24 829.86 296.52 830.14 296.67C833.55 298.45 835.21 301.17 835.21 304.98C835.21 308.95 833.40 314.09 829.97 319.84L792.43 384.32C791.98 385.09 791.20 384.93 791.04 384.89C790.83 384.84 790.13 384.60 790.12 383.75L788.84 316.00L788.84 314.39C788.84 304.67 790.35 299.81 799.31 296.72C799.65 296.60 799.88 296.28 799.88 295.93L799.88 295.57C799.88 295.11 799.49 294.73 799.01 294.73L769.67 294.73C769.19 294.73 768.80 295.11 768.80 295.57L768.80 295.93C768.80 296.21 768.95 296.48 769.20 296.63C774.84 300.17 775.05 303.72 775.68 314.27L775.75 315.47L778.07 421.63C778.08 422.09 778.47 422.46 778.94 422.46L779.47 422.46C779.78 422.46 780.08 422.29 780.23 422.03L836.83 320.13C843.47 308.85 849.70 300.55 858.53 296.69" fill-rule="nonzero"/><path d="M930.62 295.08C929.93 294.45 928.99 294.19 928.04 294.36C926.15 294.69 923.95 294.73 922.47 294.73L868.36 294.73C867.88 294.73 867.48 295.11 867.48 295.57L867.48 295.93C867.48 296.25 867.68 296.55 867.98 296.68C872.50 298.78 874.26 301.35 874.26 305.87C874.26 308.51 873.61 311.70 872.50 316.32L851.82 398.70C849.10 409.92 846.41 415.17 836.86 418.70C836.53 418.82 836.30 419.14 836.30 419.48L836.30 419.84C836.30 420.30 836.69 420.68 837.17 420.68L901.21 420.68C902.46 420.68 903.58 419.92 904.01 418.78L915.45 388.17C915.54 387.91 915.50 387.63 915.34 387.40C915.17 387.18 914.91 387.04 914.63 387.04L914.27 387.04C913.98 387.04 913.71 387.18 913.55 387.42C899.62 407.59 887.26 415.09 867.94 415.09L863.50 415.09C863.11 415.09 862.76 414.92 862.52 414.64C862.29 414.34 862.20 413.97 862.30 413.61L875.88 359.99C876.01 359.45 876.50 359.08 877.08 359.08L878.10 359.08C892.54 359.08 896.03 359.68 898.08 375.39C898.14 375.80 898.51 376.12 898.95 376.12L899.30 376.12C899.70 376.12 900.05 375.86 900.15 375.48L910.13 335.18C910.19 334.92 910.13 334.66 909.96 334.46C909.80 334.26 909.55 334.14 909.28 334.14L908.92 334.14C908.62 334.14 908.34 334.30 908.18 334.55C898.13 350.60 893.22 353.84 878.99 353.84C878.61 353.84 878.25 353.68 878.02 353.39C877.78 353.10 877.70 352.73 877.79 352.37L890.49 301.24C890.63 300.70 891.12 300.32 891.69 300.32L897.34 300.32C916.91 300.32 922.19 307.79 926.61 324.54C926.71 324.91 927.06 325.17 927.46 325.17L927.81 325.17C928.26 325.17 928.63 324.85 928.68 324.42L931.56 297.48C931.66 296.57 931.32 295.70 930.62 295.08" fill-rule="nonzero"/><path d="M683.50 232.81C683.32 232.81 683.08 232.56 683.08 232.38L683.08 229.77C683.08 229.59 683.32 229.35 683.50 229.35L700.73 229.35C700.92 229.35 701.16 229.59 701.16 229.77L701.16 232.38C701.16 232.56 700.92 232.81 700.73 232.81L694.18 232.81L694.18 247.18C694.18 247.36 694.00 247.55 693.82 247.55L690.42 247.55C690.24 247.55 690.06 247.36 690.06 247.18L690.06 232.81L683.50 232.81" fill-rule="nonzero"/><path d="M725.79 247.18C725.79 247.36 725.61 247.55 725.43 247.55L722.03 247.55C721.85 247.55 721.66 247.36 721.66 247.18L721.66 240.72L711.20 240.72L711.20 247.18C711.20 247.36 711.01 247.55 710.83 247.55L707.44 247.55C707.25 247.55 707.07 247.36 707.07 247.18L707.07 229.71C707.07 229.53 707.25 229.35 707.44 229.35L710.83 229.35C711.01 229.35 711.20 229.53 711.20 229.71L711.20 237.26L721.66 237.26L721.66 229.71C721.66 229.53 721.85 229.35 722.03 229.35L725.43 229.35C725.61 229.35 725.79 229.53 725.79 229.71L725.79 247.18" fill-rule="nonzero"/><path d="M737.68 239.96L737.68 244.09L748.35 244.09C748.54 244.09 748.78 244.33 748.78 244.51L748.78 247.12C748.78 247.30 748.54 247.55 748.35 247.55L733.92 247.55C733.74 247.55 733.55 247.36 733.55 247.18L733.55 229.71C733.55 229.53 733.74 229.35 733.92 229.35L748.17 229.35C748.35 229.35 748.60 229.59 748.60 229.77L748.60 232.38C748.60 232.56 748.35 232.81 748.17 232.81L737.68 232.81L737.68 236.51L747.26 236.51C747.45 236.51 747.69 236.75 747.69 236.93L747.69 239.54C747.69 239.72 747.45 239.96 747.26 239.96L737.68 239.96" fill-rule="nonzero"/><path d="M647.35 492.32C647.17 492.32 646.98 492.14 646.98 491.95L646.98 474.48C646.98 474.30 647.17 474.12 647.35 474.12L656.66 474.12C660.78 474.12 662.97 476.30 662.97 479.13C662.97 480.58 662.39 481.73 661.39 482.55L661.39 482.61C662.82 483.52 663.67 484.98 663.67 486.86C663.67 490.35 661.12 492.32 656.75 492.32L647.35 492.32M651.11 477.58L651.11 481.28L656.39 481.28C658.21 481.28 658.84 480.43 658.84 479.46C658.84 478.43 658.02 477.58 656.08 477.58L651.11 477.58M656.33 488.86C658.63 488.86 659.54 488.13 659.54 486.68C659.54 485.34 658.51 484.43 656.24 484.43L651.11 484.43L651.11 488.86L656.33 488.86" fill-rule="nonzero"/><path d="M684.32 474.48C684.32 474.30 684.51 474.12 684.69 474.12L688.09 474.12C688.27 474.12 688.45 474.30 688.45 474.48L688.45 483.61C688.45 489.50 684.75 492.62 679.17 492.62C673.59 492.62 669.88 489.50 669.88 483.61L669.88 474.48C669.88 474.30 670.07 474.12 670.25 474.12L673.65 474.12C673.83 474.12 674.01 474.30 674.01 474.48L674.01 483.58C674.01 487.34 675.86 489.16 679.17 489.16C682.47 489.16 684.32 487.34 684.32 483.58L684.32 474.48" fill-rule="nonzero"/><path d="M706.59 483.16L713.59 491.89C713.69 492.01 713.72 492.08 713.72 492.14C713.72 492.23 713.65 492.32 713.53 492.32L709.23 492.32C708.83 492.32 708.77 492.29 708.50 491.95L703.74 486.04L703.68 486.04C703.68 486.04 702.43 487.80 701.82 488.59L699.19 491.95C698.91 492.32 698.82 492.32 698.46 492.32L694.39 492.32C694.27 492.32 694.21 492.23 694.21 492.14C694.21 492.08 694.24 492.01 694.33 491.89L701.28 482.92L694.60 474.55C694.52 474.42 694.48 474.36 694.48 474.30C694.48 474.21 694.54 474.12 694.67 474.12L698.91 474.12C699.31 474.12 699.43 474.15 699.73 474.55L704.19 480.10L704.25 480.10C704.25 480.10 704.83 479.19 705.53 478.27L708.44 474.55C708.71 474.21 708.89 474.12 709.17 474.12L713.26 474.12C713.38 474.12 713.44 474.21 713.44 474.30C713.44 474.39 713.41 474.45 713.32 474.58L706.59 483.16" fill-rule="nonzero"/><path d="M718.26 477.58C718.08 477.58 717.84 477.34 717.84 477.16L717.84 474.55C717.84 474.36 718.08 474.12 718.26 474.12L735.50 474.12C735.68 474.12 735.92 474.36 735.92 474.55L735.92 477.16C735.92 477.34 735.68 477.58 735.50 477.58L728.94 477.58L728.94 491.95C728.94 492.14 728.76 492.32 728.58 492.32L725.18 492.32C725.00 492.32 724.82 492.14 724.82 491.95L724.82 477.58L718.26 477.58" fill-rule="nonzero"/><path d="M760.06 483.22C760.06 488.92 755.48 492.62 750.02 492.62C744.56 492.62 739.98 488.92 739.98 483.22C739.98 477.61 744.56 473.82 750.02 473.82C755.48 473.82 760.06 477.61 760.06 483.22M744.11 483.22C744.11 486.89 746.81 489.16 750.02 489.16C753.24 489.16 755.94 486.89 755.94 483.22C755.94 479.55 753.24 477.28 750.02 477.28C746.81 477.28 744.11 479.55 744.11 483.22" fill-rule="nonzero"/><path d="M782.45 492.32L773.17 482.85C772.20 481.89 771.10 480.52 771.10 480.52L771.01 480.52L771.01 491.95C771.01 492.14 770.83 492.32 770.65 492.32L767.25 492.32C767.07 492.32 766.89 492.14 766.89 491.95L766.89 474.48C766.89 474.30 767.07 474.12 767.25 474.12L770.04 474.12L779.23 483.46C780.23 484.46 781.36 485.92 781.36 485.92L781.48 485.92L781.48 474.48C781.48 474.30 781.66 474.12 781.84 474.12L785.24 474.12C785.42 474.12 785.61 474.30 785.61 474.48L785.61 491.95C785.61 492.14 785.42 492.32 785.24 492.32L782.45 492.32" fill-rule="nonzero"/></svg>`,birch:`<svg xmlns="http://www.w3.org/2000/svg" viewBox="1157.8 693.1 189.8 42.4" fill="currentColor"><path d="M1174.98 707.43C1174.98 708.12 1174.83 708.79 1174.52 709.42C1174.22 710.05 1173.78 710.58 1173.22 711.03C1172.85 711.32 1172.47 711.53 1172.09 711.68C1171.71 711.82 1171.33 711.91 1170.94 711.96C1170.55 712.00 1170.09 712.02 1169.55 712.02L1159.77 712.02L1159.77 695.48L1169.55 695.48C1170.41 695.48 1171.19 695.67 1171.90 696.05C1172.61 696.43 1173.18 696.95 1173.59 697.63C1174.01 698.31 1174.22 699.08 1174.22 699.93C1174.22 700.63 1174.08 701.25 1173.79 701.80C1173.51 702.34 1173.10 702.88 1172.55 703.41C1173.33 703.86 1173.93 704.43 1174.35 705.10C1174.77 705.78 1174.98 706.55 1174.98 707.43M1172.71 699.91C1172.71 699.30 1172.57 698.78 1172.30 698.35C1172.03 697.91 1171.66 697.58 1171.18 697.36C1170.71 697.13 1170.16 697.02 1169.55 697.02L1161.28 697.02L1161.28 702.79L1169.55 702.79C1170.12 702.79 1170.66 702.68 1171.15 702.45C1171.64 702.22 1172.02 701.89 1172.29 701.46C1172.57 701.02 1172.71 700.50 1172.71 699.91M1173.44 707.43C1173.44 706.37 1173.07 705.58 1172.33 705.08C1171.60 704.57 1170.67 704.32 1169.55 704.32L1161.28 704.32L1161.28 710.50L1169.55 710.50C1170.22 710.50 1170.77 710.45 1171.20 710.36C1171.63 710.27 1172.05 710.05 1172.44 709.71C1173.10 709.11 1173.44 708.35 1173.44 707.43" fill-rule="nonzero"/><path d="M1180.80 695.48H1182.28V712.02H1180.80Z" fill-rule="nonzero"/><path d="M1203.75 700.24C1203.75 700.71 1203.67 701.19 1203.53 701.69C1203.38 702.19 1203.16 702.66 1202.87 703.09C1202.59 703.53 1202.26 703.87 1201.90 704.12C1201.50 704.40 1201.04 704.61 1200.52 704.76C1200.00 704.91 1199.55 705.00 1199.19 705.03L1203.40 712.02L1201.64 712.02L1197.45 705.03L1190.21 705.03L1190.21 712.02L1188.66 712.02L1188.66 695.46L1198.43 695.46C1199.25 695.46 1199.85 695.51 1200.23 695.59C1200.61 695.67 1201.06 695.85 1201.57 696.13C1202.22 696.48 1202.75 697.06 1203.15 697.86C1203.55 698.67 1203.75 699.46 1203.75 700.24M1202.24 700.17C1202.24 698.95 1201.77 698.06 1200.86 697.51C1200.57 697.33 1200.22 697.20 1199.81 697.12C1199.39 697.04 1198.70 697.00 1197.76 697.00L1190.21 697.00L1190.21 703.53L1197.76 703.53C1198.65 703.53 1199.32 703.48 1199.79 703.39C1200.26 703.31 1200.65 703.15 1200.96 702.92C1201.37 702.62 1201.68 702.21 1201.90 701.72C1202.13 701.22 1202.24 700.70 1202.24 700.17" fill-rule="nonzero"/><path d="M1225.07 709.00C1224.29 709.74 1223.47 710.36 1222.63 710.86C1221.79 711.36 1220.90 711.74 1219.97 712.01C1219.03 712.27 1218.02 712.40 1216.96 712.40C1215.34 712.40 1213.83 712.03 1212.46 711.29C1211.09 710.54 1210.00 709.51 1209.21 708.19C1208.41 706.87 1208.01 705.39 1208.01 703.77C1208.01 702.50 1208.24 701.33 1208.71 700.27C1209.17 699.20 1209.81 698.28 1210.63 697.51C1211.45 696.75 1212.41 696.15 1213.52 695.73C1214.62 695.31 1215.80 695.10 1217.06 695.10C1218.15 695.10 1219.15 695.21 1220.07 695.43C1220.99 695.65 1221.86 696.00 1222.68 696.48C1223.50 696.96 1224.27 697.57 1225.01 698.32L1223.97 699.42C1223.36 698.79 1222.69 698.25 1221.99 697.84C1221.28 697.42 1220.53 697.11 1219.74 696.91C1218.95 696.72 1218.09 696.62 1217.19 696.62C1216.14 696.62 1215.14 696.79 1214.21 697.12C1213.27 697.45 1212.44 697.93 1211.74 698.57C1211.04 699.20 1210.49 699.96 1210.11 700.84C1209.72 701.73 1209.52 702.70 1209.52 703.77C1209.52 705.11 1209.86 706.34 1210.54 707.42C1211.22 708.51 1212.14 709.36 1213.29 709.96C1214.45 710.57 1215.71 710.88 1217.06 710.88C1219.53 710.88 1221.85 709.88 1224.03 707.89L1225.07 709.00" fill-rule="nonzero"/><path d="M1244.95 712.02L1243.46 712.02L1243.46 704.14L1231.86 704.14L1231.86 712.02L1230.34 712.02L1230.34 695.46L1231.86 695.46L1231.86 702.66L1243.46 702.66L1243.46 695.46L1244.95 695.46L1244.95 712.02" fill-rule="nonzero"/><path d="M1276.59 707.28C1276.59 708.53 1276.17 709.54 1275.33 710.30C1274.49 711.06 1273.46 711.61 1272.23 711.92C1271.00 712.24 1269.78 712.40 1268.55 712.40C1267.06 712.40 1265.65 712.17 1264.32 711.69C1263.79 711.51 1263.31 711.29 1262.88 711.03C1262.45 710.78 1262.06 710.50 1261.71 710.21C1261.36 709.92 1260.93 709.51 1260.40 709.00L1261.45 707.91C1261.98 708.46 1262.51 708.92 1263.06 709.29C1263.59 709.67 1264.16 709.98 1264.76 710.21C1265.35 710.45 1265.97 710.62 1266.62 710.72C1267.27 710.83 1267.96 710.88 1268.68 710.88C1269.60 710.88 1270.54 710.78 1271.51 710.57C1272.47 710.38 1273.31 710.01 1274.00 709.48C1274.70 708.94 1275.05 708.21 1275.05 707.30C1275.05 706.33 1274.67 705.58 1273.89 705.05C1273.11 704.53 1272.25 704.22 1271.31 704.14C1271.10 704.12 1270.76 704.11 1270.29 704.09C1269.82 704.09 1269.21 704.08 1268.47 704.07C1267.73 704.07 1267.21 704.07 1266.93 704.06C1265.47 704.04 1264.22 703.70 1263.18 703.06C1262.13 702.42 1261.60 701.41 1261.60 700.06C1261.60 699.27 1261.80 698.57 1262.20 697.96C1262.59 697.35 1263.11 696.85 1263.74 696.44C1264.38 696.04 1265.09 695.73 1265.88 695.51C1266.85 695.24 1267.90 695.10 1269.02 695.10C1270.29 695.10 1271.44 695.30 1272.47 695.69C1273.50 696.08 1274.56 696.68 1275.63 697.49L1274.70 698.62C1273.59 697.91 1272.61 697.39 1271.75 697.08C1270.89 696.76 1269.89 696.60 1268.75 696.60C1268.00 696.60 1267.29 696.67 1266.62 696.82C1266.04 696.97 1265.48 697.18 1264.95 697.45C1264.41 697.73 1263.98 698.09 1263.63 698.53C1263.29 698.97 1263.12 699.47 1263.12 700.04C1263.12 701.62 1264.39 702.46 1266.93 702.55C1267.26 702.56 1267.74 702.57 1268.39 702.59C1269.03 702.60 1269.68 702.62 1270.32 702.64C1270.96 702.66 1271.34 702.67 1271.44 702.68C1272.14 702.74 1272.81 702.88 1273.43 703.10C1274.06 703.32 1274.61 703.62 1275.08 704.01C1275.56 704.40 1275.92 704.86 1276.19 705.41C1276.45 705.95 1276.59 706.57 1276.59 707.28" fill-rule="nonzero"/><path d="M1293.51 696.97L1287.23 696.97L1287.23 712.02L1285.72 712.02L1285.72 696.97L1279.35 696.97L1279.35 695.46L1293.51 695.46L1293.51 696.97" fill-rule="nonzero"/><path d="M1311.81 712.02L1310.12 712.02L1307.20 706.12L1298.70 706.12L1295.78 712.02L1294.09 712.02L1302.21 695.46L1303.76 695.46L1311.81 712.02M1306.52 704.61L1302.99 697.37L1299.45 704.61L1306.52 704.61" fill-rule="nonzero"/><path d="M1327.82 695.48L1320.40 704.81L1320.40 712.02L1318.87 712.02L1318.87 704.81L1311.32 695.48L1313.31 695.48L1319.65 703.34L1325.90 695.48L1327.82 695.48" fill-rule="nonzero"/><path d="M1345.57 707.28C1345.57 708.53 1345.15 709.54 1344.31 710.30C1343.47 711.06 1342.44 711.61 1341.21 711.92C1339.98 712.24 1338.76 712.40 1337.53 712.40C1336.04 712.40 1334.63 712.17 1333.30 711.69C1332.77 711.51 1332.29 711.29 1331.86 711.03C1331.43 710.78 1331.04 710.50 1330.69 710.21C1330.34 709.92 1329.91 709.51 1329.38 709.00L1330.43 707.91C1330.96 708.46 1331.50 708.92 1332.04 709.29C1332.57 709.67 1333.14 709.98 1333.74 710.21C1334.33 710.45 1334.95 710.62 1335.60 710.72C1336.25 710.83 1336.94 710.88 1337.66 710.88C1338.58 710.88 1339.52 710.78 1340.49 710.57C1341.46 710.38 1342.29 710.01 1342.98 709.48C1343.68 708.94 1344.03 708.21 1344.03 707.30C1344.03 706.33 1343.65 705.58 1342.87 705.05C1342.10 704.53 1341.23 704.22 1340.29 704.14C1340.08 704.12 1339.74 704.11 1339.27 704.09C1338.80 704.09 1338.19 704.08 1337.45 704.07C1336.71 704.07 1336.19 704.07 1335.91 704.06C1334.45 704.04 1333.20 703.70 1332.16 703.06C1331.11 702.42 1330.58 701.41 1330.58 700.06C1330.58 699.27 1330.78 698.57 1331.18 697.96C1331.57 697.35 1332.09 696.85 1332.72 696.44C1333.36 696.04 1334.07 695.73 1334.86 695.51C1335.84 695.24 1336.88 695.10 1338.00 695.10C1339.27 695.10 1340.42 695.30 1341.45 695.69C1342.48 696.08 1343.54 696.68 1344.61 697.49L1343.68 698.62C1342.57 697.91 1341.59 697.39 1340.73 697.08C1339.87 696.76 1338.87 696.60 1337.73 696.60C1336.98 696.60 1336.27 696.67 1335.60 696.82C1335.02 696.97 1334.46 697.18 1333.93 697.45C1333.39 697.73 1332.96 698.09 1332.61 698.53C1332.27 698.97 1332.10 699.47 1332.10 700.04C1332.10 701.62 1333.37 702.46 1335.91 702.55C1336.24 702.56 1336.73 702.57 1337.37 702.59C1338.01 702.60 1338.66 702.62 1339.30 702.64C1339.94 702.66 1340.32 702.67 1340.42 702.68C1341.12 702.74 1341.79 702.88 1342.41 703.10C1343.04 703.32 1343.59 703.62 1344.06 704.01C1344.54 704.40 1344.91 704.86 1345.17 705.41C1345.43 705.95 1345.57 706.57 1345.57 707.28" fill-rule="nonzero"/><path d="M1337.28 695.12C1337.05 695.14 1336.82 695.15 1336.59 695.18C1336.71 695.40 1336.83 695.61 1336.96 695.82C1337.13 696.09 1337.30 696.35 1337.49 696.60C1337.57 696.60 1337.65 696.60 1337.73 696.60C1337.92 696.60 1338.11 696.60 1338.29 696.61C1338.12 696.40 1337.96 696.19 1337.81 695.96L1342.11 695.96C1341.89 695.86 1341.67 695.77 1341.45 695.69C1341.07 695.55 1340.68 695.43 1340.27 695.34L1337.41 695.34C1337.37 695.27 1337.33 695.20 1337.28 695.12" fill-rule="nonzero"/><path d="M1212.25 733.30C1212.20 733.25 1212.17 733.18 1212.17 733.11L1212.17 728.56C1212.17 728.48 1212.20 728.42 1212.25 728.37C1212.30 728.32 1212.37 728.29 1212.44 728.29L1213.74 728.29C1214.09 728.29 1214.41 728.38 1214.71 728.55C1215.00 728.73 1215.23 728.96 1215.40 729.26C1215.57 729.55 1215.66 729.87 1215.66 730.23L1215.66 731.45C1215.66 731.80 1215.57 732.12 1215.40 732.42C1215.23 732.71 1215.00 732.94 1214.71 733.12C1214.41 733.29 1214.09 733.38 1213.74 733.38L1212.44 733.38C1212.37 733.38 1212.30 733.35 1212.25 733.30M1213.74 732.81C1213.99 732.81 1214.21 732.75 1214.41 732.64C1214.61 732.52 1214.77 732.36 1214.88 732.16C1215.00 731.95 1215.06 731.73 1215.06 731.50L1215.06 730.17C1215.06 729.93 1215.00 729.71 1214.88 729.51C1214.77 729.31 1214.61 729.15 1214.41 729.03C1214.21 728.91 1213.99 728.85 1213.74 728.85M1212.78 728.85H1213.74V732.81H1212.78Z" fill-rule="nonzero"/><path d="M1217.70 733.30C1217.64 733.25 1217.62 733.18 1217.62 733.11L1217.62 728.56C1217.62 728.48 1217.64 728.42 1217.70 728.37C1217.75 728.32 1217.81 728.29 1217.88 728.29L1220.30 728.29C1220.33 728.29 1220.35 728.30 1220.37 728.32C1220.39 728.34 1220.40 728.36 1220.40 728.40L1220.40 728.75C1220.40 728.78 1220.39 728.81 1220.37 728.83C1220.35 728.84 1220.33 728.85 1220.30 728.85L1218.22 728.85L1218.22 730.42L1219.80 730.42C1219.84 730.42 1219.86 730.43 1219.88 730.45C1219.90 730.47 1219.91 730.50 1219.91 730.52L1219.91 730.87C1219.91 730.90 1219.90 730.92 1219.88 730.94C1219.86 730.96 1219.84 730.97 1219.80 730.97L1218.22 730.97L1218.22 732.81L1220.30 732.81C1220.33 732.81 1220.35 732.82 1220.37 732.84C1220.39 732.86 1220.40 732.89 1220.40 732.91L1220.40 733.28C1220.40 733.30 1220.39 733.33 1220.37 733.35C1220.35 733.37 1220.33 733.38 1220.30 733.38L1217.88 733.38C1217.81 733.38 1217.75 733.35 1217.70 733.30" fill-rule="nonzero"/><path d="M1222.85 733.37C1222.61 733.30 1222.40 733.21 1222.22 733.08C1222.20 733.07 1222.19 733.06 1222.18 733.03C1222.18 733.01 1222.18 732.98 1222.18 732.96L1222.35 732.63C1222.38 732.59 1222.41 732.56 1222.46 732.56C1222.48 732.56 1222.50 732.57 1222.51 732.58C1222.89 732.80 1223.25 732.91 1223.59 732.91C1223.90 732.91 1224.16 732.84 1224.36 732.68C1224.56 732.52 1224.66 732.31 1224.66 732.04C1224.66 731.86 1224.62 731.72 1224.52 731.61C1224.44 731.49 1224.33 731.41 1224.19 731.34C1224.07 731.27 1223.88 731.19 1223.64 731.09C1223.34 730.98 1223.09 730.87 1222.90 730.77C1222.72 730.67 1222.56 730.52 1222.42 730.34C1222.28 730.14 1222.21 729.90 1222.21 729.59C1222.21 729.29 1222.29 729.04 1222.43 728.82C1222.57 728.61 1222.77 728.45 1223.01 728.35C1223.25 728.25 1223.51 728.20 1223.80 728.20C1224.03 728.20 1224.26 728.23 1224.49 728.30C1224.71 728.36 1224.91 728.45 1225.07 728.56C1225.10 728.57 1225.11 728.59 1225.12 728.62C1225.13 728.64 1225.12 728.67 1225.11 728.69L1224.95 729.00C1224.93 729.02 1224.91 729.05 1224.88 729.05C1224.85 729.06 1224.82 729.06 1224.79 729.04C1224.46 728.84 1224.13 728.75 1223.81 728.75C1223.51 728.75 1223.27 728.82 1223.09 728.96C1222.91 729.11 1222.82 729.31 1222.82 729.57C1222.82 729.74 1222.87 729.89 1222.96 730.00C1223.04 730.12 1223.15 730.21 1223.28 730.28C1223.41 730.34 1223.60 730.42 1223.84 730.51C1223.88 730.54 1224.05 730.60 1224.33 730.71C1224.62 730.82 1224.85 730.98 1225.02 731.20C1225.18 731.41 1225.27 731.68 1225.27 731.99C1225.27 732.29 1225.19 732.55 1225.05 732.78C1224.91 733.00 1224.71 733.17 1224.45 733.29C1224.20 733.41 1223.90 733.47 1223.58 733.47C1223.34 733.47 1223.09 733.44 1222.85 733.37" fill-rule="nonzero"/><path d="M1227.04 733.35C1227.02 733.33 1227.01 733.30 1227.01 733.28L1227.01 732.93C1227.01 732.90 1227.02 732.88 1227.04 732.86C1227.06 732.84 1227.08 732.83 1227.11 732.83L1227.85 732.83L1227.85 728.84L1227.11 728.84C1227.08 728.84 1227.06 728.83 1227.04 728.81C1227.02 728.79 1227.01 728.77 1227.01 728.74L1227.01 728.40C1227.01 728.36 1227.02 728.34 1227.04 728.32C1227.06 728.30 1227.08 728.29 1227.11 728.29L1229.19 728.29C1229.23 728.29 1229.25 728.30 1229.27 728.32C1229.29 728.34 1229.30 728.36 1229.30 728.40L1229.30 728.74C1229.30 728.77 1229.29 728.79 1229.27 728.81C1229.25 728.83 1229.23 728.84 1229.19 728.84L1228.45 728.84L1228.45 732.83L1229.19 732.83C1229.23 732.83 1229.25 732.84 1229.27 732.86C1229.29 732.88 1229.30 732.90 1229.30 732.93L1229.30 733.28C1229.30 733.30 1229.29 733.33 1229.27 733.35C1229.25 733.37 1229.23 733.38 1229.19 733.38L1227.11 733.38C1227.08 733.38 1227.06 733.37 1227.04 733.35" fill-rule="nonzero"/><path d="M1231.88 733.22C1231.61 733.06 1231.39 732.85 1231.23 732.57C1231.07 732.30 1230.98 732.00 1230.98 731.68L1230.98 729.97C1230.98 729.65 1231.07 729.36 1231.23 729.08C1231.39 728.81 1231.61 728.59 1231.88 728.43C1232.15 728.27 1232.45 728.19 1232.77 728.19C1233.04 728.19 1233.30 728.24 1233.53 728.33C1233.76 728.42 1233.97 728.55 1234.14 728.73C1234.16 728.74 1234.18 728.77 1234.18 728.81C1234.18 728.84 1234.16 728.88 1234.14 728.91C1234.11 728.95 1234.04 729.02 1233.93 729.12C1233.90 729.14 1233.86 729.16 1233.83 729.16C1233.79 729.16 1233.75 729.14 1233.72 729.11C1233.47 728.87 1233.16 728.75 1232.78 728.75C1232.57 728.75 1232.37 728.81 1232.19 728.92C1232.00 729.04 1231.86 729.18 1231.75 729.37C1231.64 729.56 1231.58 729.76 1231.58 729.97L1231.58 731.68C1231.58 731.89 1231.64 732.10 1231.75 732.28C1231.86 732.47 1232.00 732.62 1232.19 732.73C1232.37 732.85 1232.57 732.90 1232.78 732.90C1233.00 732.90 1233.19 732.85 1233.38 732.74C1233.56 732.63 1233.70 732.49 1233.81 732.31C1233.92 732.12 1233.97 731.92 1233.97 731.71L1233.97 731.13L1232.94 731.13C1232.91 731.13 1232.88 731.12 1232.86 731.10C1232.85 731.08 1232.83 731.06 1232.83 731.03L1232.83 730.69C1232.83 730.66 1232.85 730.64 1232.86 730.62C1232.88 730.60 1232.91 730.59 1232.94 730.59L1234.30 730.59C1234.37 730.59 1234.43 730.61 1234.48 730.66C1234.53 730.72 1234.56 730.78 1234.56 730.85L1234.56 731.68C1234.56 732.00 1234.48 732.30 1234.32 732.57C1234.16 732.85 1233.94 733.06 1233.67 733.22C1233.40 733.38 1233.10 733.46 1232.77 733.46C1232.45 733.46 1232.15 733.38 1231.88 733.22" fill-rule="nonzero"/><path d="M1236.51 733.35C1236.49 733.33 1236.48 733.30 1236.48 733.28L1236.48 728.45C1236.48 728.40 1236.50 728.36 1236.53 728.34C1236.56 728.30 1236.59 728.29 1236.64 728.29L1237.07 728.29C1237.11 728.29 1237.15 728.30 1237.18 728.32C1237.21 728.34 1237.24 728.36 1237.26 728.40L1239.58 732.43L1239.58 728.40C1239.58 728.36 1239.59 728.34 1239.61 728.32C1239.63 728.30 1239.65 728.29 1239.68 728.29L1240.05 728.29C1240.08 728.29 1240.10 728.30 1240.12 728.32C1240.14 728.34 1240.15 728.36 1240.15 728.40L1240.15 733.22C1240.15 733.27 1240.14 733.30 1240.11 733.33C1240.08 733.36 1240.04 733.38 1240.00 733.38L1239.56 733.38C1239.52 733.38 1239.48 733.37 1239.45 733.35C1239.41 733.34 1239.38 733.31 1239.37 733.28L1237.05 729.24L1237.05 733.28C1237.05 733.30 1237.04 733.33 1237.03 733.35C1237.01 733.37 1236.98 733.38 1236.95 733.38L1236.59 733.38C1236.56 733.38 1236.53 733.37 1236.51 733.35" fill-rule="nonzero"/><path d="M1242.34 733.30C1242.29 733.25 1242.26 733.18 1242.26 733.11L1242.26 728.56C1242.26 728.48 1242.29 728.42 1242.34 728.37C1242.39 728.32 1242.46 728.29 1242.53 728.29L1244.94 728.29C1244.98 728.29 1245.00 728.30 1245.02 728.32C1245.04 728.34 1245.05 728.36 1245.05 728.40L1245.05 728.75C1245.05 728.78 1245.04 728.81 1245.02 728.83C1245.00 728.84 1244.98 728.85 1244.94 728.85L1242.87 728.85L1242.87 730.42L1244.45 730.42C1244.48 730.42 1244.51 730.43 1244.53 730.45C1244.54 730.47 1244.55 730.50 1244.55 730.52L1244.55 730.87C1244.55 730.90 1244.54 730.92 1244.53 730.94C1244.51 730.96 1244.48 730.97 1244.45 730.97L1242.87 730.97L1242.87 732.81L1244.94 732.81C1244.98 732.81 1245.00 732.82 1245.02 732.84C1245.04 732.86 1245.05 732.89 1245.05 732.91L1245.05 733.28C1245.05 733.30 1245.04 733.33 1245.02 733.35C1245.00 733.37 1244.98 733.38 1244.94 733.38L1242.53 733.38C1242.46 733.38 1242.39 733.35 1242.34 733.30" fill-rule="nonzero"/><path d="M1247.03 733.30C1246.98 733.25 1246.95 733.18 1246.95 733.11L1246.95 728.56C1246.95 728.48 1246.98 728.42 1247.03 728.37C1247.08 728.32 1247.14 728.29 1247.21 728.29L1248.52 728.29C1248.87 728.29 1249.19 728.38 1249.48 728.55C1249.77 728.73 1250.01 728.96 1250.18 729.26C1250.35 729.55 1250.44 729.87 1250.44 730.23L1250.44 731.45C1250.44 731.80 1250.35 732.12 1250.18 732.42C1250.01 732.71 1249.77 732.94 1249.48 733.12C1249.19 733.29 1248.87 733.38 1248.52 733.38L1247.21 733.38C1247.14 733.38 1247.08 733.35 1247.03 733.30M1248.52 732.81C1248.76 732.81 1248.98 732.75 1249.18 732.64C1249.38 732.52 1249.54 732.36 1249.66 732.16C1249.77 731.95 1249.83 731.73 1249.83 731.50L1249.83 730.17C1249.83 729.93 1249.77 729.71 1249.66 729.51C1249.54 729.31 1249.38 729.15 1249.18 729.03C1248.98 728.91 1248.76 728.85 1248.52 728.85M1247.55 728.85H1248.52V732.81H1247.55Z" fill-rule="nonzero"/><path d="M1255.34 733.35C1255.33 733.33 1255.32 733.30 1255.32 733.28L1255.32 728.40C1255.32 728.36 1255.33 728.34 1255.34 728.32C1255.36 728.30 1255.39 728.29 1255.42 728.29L1255.81 728.29C1255.84 728.29 1255.87 728.30 1255.89 728.32C1255.91 728.34 1255.92 728.36 1255.92 728.40L1255.92 730.42L1258.38 730.42L1258.38 728.40C1258.38 728.36 1258.39 728.34 1258.41 728.32C1258.43 728.30 1258.45 728.29 1258.49 728.29L1258.88 728.29C1258.91 728.29 1258.94 728.30 1258.95 728.32C1258.97 728.34 1258.98 728.36 1258.98 728.40L1258.98 733.28C1258.98 733.30 1258.97 733.33 1258.95 733.35C1258.94 733.37 1258.91 733.38 1258.88 733.38L1258.49 733.38C1258.45 733.38 1258.43 733.37 1258.41 733.35C1258.39 733.33 1258.38 733.30 1258.38 733.28L1258.38 730.97L1255.92 730.97L1255.92 733.28C1255.92 733.30 1255.91 733.33 1255.89 733.35C1255.87 733.37 1255.84 733.38 1255.81 733.38L1255.42 733.38C1255.39 733.38 1255.36 733.37 1255.34 733.35" fill-rule="nonzero"/><path d="M1261.88 733.23C1261.61 733.07 1261.39 732.85 1261.23 732.58C1261.07 732.31 1260.98 732.01 1260.98 731.68L1260.98 729.98C1260.98 729.66 1261.07 729.36 1261.23 729.09C1261.39 728.82 1261.61 728.60 1261.88 728.44C1262.16 728.28 1262.46 728.20 1262.78 728.20C1263.10 728.20 1263.40 728.28 1263.68 728.44C1263.96 728.60 1264.18 728.82 1264.34 729.09C1264.50 729.36 1264.58 729.66 1264.58 729.98L1264.58 731.68C1264.58 732.01 1264.50 732.31 1264.34 732.58C1264.18 732.85 1263.96 733.07 1263.68 733.23C1263.40 733.39 1263.10 733.47 1262.78 733.47C1262.46 733.47 1262.16 733.39 1261.88 733.23M1263.38 732.74C1263.56 732.63 1263.71 732.48 1263.81 732.29C1263.92 732.10 1263.98 731.90 1263.98 731.68L1263.98 729.98C1263.98 729.77 1263.92 729.57 1263.81 729.38C1263.71 729.19 1263.56 729.04 1263.38 728.93C1263.19 728.82 1263.00 728.76 1262.78 728.76C1262.57 728.76 1262.36 728.82 1262.18 728.93C1262.00 729.04 1261.85 729.19 1261.74 729.38C1261.64 729.57 1261.58 729.77 1261.58 729.98L1261.58 731.68C1261.58 731.90 1261.64 732.10 1261.74 732.29C1261.85 732.48 1262.00 732.63 1262.18 732.74C1262.36 732.85 1262.57 732.91 1262.78 732.91C1263.00 732.91 1263.19 732.85 1263.38 732.74" fill-rule="nonzero"/><path d="M1266.65 733.30C1266.60 733.25 1266.57 733.18 1266.57 733.11L1266.57 728.40C1266.57 728.36 1266.58 728.34 1266.60 728.32C1266.62 728.30 1266.64 728.29 1266.68 728.29L1267.07 728.29C1267.10 728.29 1267.13 728.30 1267.14 728.32C1267.17 728.34 1267.18 728.36 1267.18 728.40L1267.18 732.81L1269.03 732.81C1269.06 732.81 1269.08 732.82 1269.10 732.84C1269.13 732.86 1269.13 732.89 1269.13 732.91L1269.13 733.28C1269.13 733.30 1269.13 733.33 1269.10 733.35C1269.08 733.37 1269.06 733.38 1269.03 733.38L1266.84 733.38C1266.76 733.38 1266.70 733.35 1266.65 733.30" fill-rule="nonzero"/><path d="M1270.90 733.35C1270.88 733.33 1270.87 733.30 1270.87 733.28L1270.87 732.93C1270.87 732.90 1270.88 732.88 1270.90 732.86C1270.92 732.84 1270.95 732.83 1270.97 732.83L1271.72 732.83L1271.72 728.84L1270.97 728.84C1270.95 728.84 1270.92 728.83 1270.90 728.81C1270.88 728.79 1270.87 728.77 1270.87 728.74L1270.87 728.40C1270.87 728.36 1270.88 728.34 1270.90 728.32C1270.92 728.30 1270.95 728.29 1270.97 728.29L1273.06 728.29C1273.09 728.29 1273.11 728.30 1273.13 728.32C1273.15 728.34 1273.16 728.36 1273.16 728.40L1273.16 728.74C1273.16 728.77 1273.15 728.79 1273.13 728.81C1273.11 728.83 1273.09 728.84 1273.06 728.84L1272.32 728.84L1272.32 732.83L1273.06 732.83C1273.09 732.83 1273.11 732.84 1273.13 732.86C1273.15 732.88 1273.16 732.90 1273.16 732.93L1273.16 733.28C1273.16 733.30 1273.15 733.33 1273.13 733.35C1273.11 733.37 1273.09 733.38 1273.06 733.38L1270.97 733.38C1270.95 733.38 1270.92 733.37 1270.90 733.35" fill-rule="nonzero"/><path d="M1275.18 733.30C1275.13 733.25 1275.10 733.18 1275.10 733.11L1275.10 728.56C1275.10 728.48 1275.13 728.42 1275.18 728.37C1275.23 728.32 1275.29 728.29 1275.36 728.29L1276.67 728.29C1277.02 728.29 1277.34 728.38 1277.63 728.55C1277.92 728.73 1278.16 728.96 1278.33 729.26C1278.50 729.55 1278.59 729.87 1278.59 730.23L1278.59 731.45C1278.59 731.80 1278.50 732.12 1278.33 732.42C1278.16 732.71 1277.92 732.94 1277.63 733.12C1277.34 733.29 1277.02 733.38 1276.67 733.38L1275.36 733.38C1275.29 733.38 1275.23 733.35 1275.18 733.30M1276.67 732.81C1276.91 732.81 1277.13 732.75 1277.33 732.64C1277.53 732.52 1277.69 732.36 1277.81 732.16C1277.92 731.95 1277.98 731.73 1277.98 731.50L1277.98 730.17C1277.98 729.93 1277.92 729.71 1277.81 729.51C1277.69 729.31 1277.53 729.15 1277.33 729.03C1277.13 728.91 1276.91 728.85 1276.67 728.85M1275.70 728.85H1276.67V732.81H1275.70Z" fill-rule="nonzero"/><path d="M1280.12 733.33C1280.10 733.30 1280.09 733.26 1280.11 733.22L1281.71 728.39C1281.71 728.36 1281.73 728.34 1281.76 728.32C1281.79 728.30 1281.82 728.29 1281.84 728.29L1282.32 728.29C1282.36 728.29 1282.38 728.30 1282.41 728.32C1282.44 728.34 1282.46 728.36 1282.47 728.39L1284.06 733.22C1284.06 733.23 1284.07 733.24 1284.07 733.27C1284.07 733.29 1284.05 733.32 1284.04 733.34C1284.01 733.36 1283.99 733.38 1283.95 733.38L1283.59 733.38C1283.56 733.38 1283.53 733.37 1283.50 733.35C1283.48 733.34 1283.46 733.31 1283.45 733.28L1283.04 732.01L1281.13 732.01L1280.72 733.28C1280.71 733.31 1280.70 733.34 1280.67 733.35C1280.64 733.37 1280.61 733.38 1280.58 733.38L1280.22 733.38C1280.18 733.38 1280.15 733.36 1280.12 733.33M1282.87 731.47L1282.09 729.05L1281.30 731.47L1282.87 731.47" fill-rule="nonzero"/><path d="M1286.48 733.35C1286.46 733.33 1286.45 733.30 1286.45 733.28L1286.45 730.93L1284.95 728.49C1284.93 728.46 1284.93 728.44 1284.93 728.41C1284.93 728.38 1284.94 728.35 1284.96 728.33C1284.99 728.30 1285.02 728.29 1285.06 728.29L1285.45 728.29C1285.50 728.29 1285.54 728.31 1285.56 728.36L1286.75 730.31L1287.94 728.36C1287.96 728.31 1288.00 728.29 1288.05 728.29L1288.44 728.29C1288.48 728.29 1288.51 728.30 1288.54 728.33C1288.56 728.35 1288.57 728.38 1288.57 728.41C1288.57 728.44 1288.56 728.46 1288.55 728.49L1287.05 730.90L1287.05 733.28C1287.05 733.30 1287.05 733.33 1287.03 733.35C1287.00 733.37 1286.98 733.38 1286.95 733.38L1286.55 733.38C1286.53 733.38 1286.50 733.37 1286.48 733.35" fill-rule="nonzero"/><path d="M1290.75 733.37C1290.51 733.30 1290.30 733.21 1290.13 733.08C1290.11 733.07 1290.09 733.06 1290.09 733.03C1290.08 733.01 1290.08 732.98 1290.09 732.96L1290.26 732.63C1290.28 732.59 1290.32 732.56 1290.36 732.56C1290.39 732.56 1290.40 732.57 1290.42 732.58C1290.80 732.80 1291.16 732.91 1291.49 732.91C1291.80 732.91 1292.06 732.84 1292.26 732.68C1292.46 732.52 1292.56 732.31 1292.56 732.04C1292.56 731.86 1292.52 731.72 1292.43 731.61C1292.34 731.49 1292.23 731.41 1292.10 731.34C1291.97 731.27 1291.78 731.19 1291.55 731.09C1291.24 730.98 1291.00 730.87 1290.81 730.77C1290.62 730.67 1290.46 730.52 1290.33 730.34C1290.19 730.14 1290.12 729.90 1290.12 729.59C1290.12 729.29 1290.19 729.04 1290.33 728.82C1290.48 728.61 1290.67 728.45 1290.91 728.35C1291.15 728.25 1291.41 728.20 1291.70 728.20C1291.94 728.20 1292.17 728.23 1292.39 728.30C1292.61 728.36 1292.81 728.45 1292.98 728.56C1293.00 728.57 1293.01 728.59 1293.02 728.62C1293.03 728.64 1293.02 728.67 1293.01 728.69L1292.85 729.00C1292.83 729.02 1292.81 729.05 1292.78 729.05C1292.75 729.06 1292.72 729.06 1292.69 729.04C1292.37 728.84 1292.04 728.75 1291.71 728.75C1291.41 728.75 1291.17 728.82 1291.00 728.96C1290.82 729.11 1290.73 729.31 1290.73 729.57C1290.73 729.74 1290.77 729.89 1290.86 730.00C1290.95 730.12 1291.05 730.21 1291.19 730.28C1291.32 730.34 1291.50 730.42 1291.74 730.51C1291.78 730.54 1291.95 730.60 1292.24 730.71C1292.52 730.82 1292.75 730.98 1292.92 731.20C1293.09 731.41 1293.17 731.68 1293.17 731.99C1293.17 732.29 1293.10 732.55 1292.95 732.78C1292.81 733.00 1292.61 733.17 1292.36 733.29C1292.10 733.41 1291.81 733.47 1291.49 733.47C1291.24 733.47 1291.00 733.44 1290.75 733.37" fill-rule="nonzero"/></svg>`};
+document.querySelectorAll('[data-logo]').forEach(e=>e.innerHTML=LOGO[e.dataset.logo]);
+
+/* ---------------- agent ---------------- */
+const AG={
+ charlie:{name:'Charlie Baxter',role:'Co-founder and Sales Director',role2:'Co-founder and Sales Director, BRIK Studios',tel:'+447353164480',telS:'07353 164480',mail:'charlie@brik-studios.com',pic:'charlie',cred:'BSc (Hons) Investment and Financial Risk Management, Cass Business School. Ten years in property.'},
+ james:{name:'James Dempsey',role:'Founder and CEO',role2:'Founder and CEO, BRIK Studios',tel:'+447772424372',telS:'07772 424372',mail:'james@brik-studios.com',pic:'james',cred:'Founder and CEO of BRIK Studios. Spent 12 years in Hong Kong as group sales director for a large multinational property investment business.'},
+ andy:{name:'Andy Davies',role:'Senior Consultant',role2:'Senior Consultant, BRIK Studios',tel:'+447760462489',telS:'07760 462489',mail:'andy@brik-studios.com',pic:'andy',cred:'Personally responsible for a significant share of the sales in every block of the Underbanks launches, with his own property portfolio.'}
+};
+const q=new URLSearchParams(location.search);
+const a=AG[(q.get('agent')||'').toLowerCase()]||AG.charlie;
+const first=a.name.split(' ')[0];
+const wa=t=>'https://wa.me/'+a.tel.replace('+','')+'?text='+encodeURIComponent(t);
+const set=(k,f)=>document.querySelectorAll('[data-a="'+k+'"]').forEach(f);
+set('name',e=>e.textContent=a.name);set('role',e=>e.textContent=a.role);set('role2',e=>e.textContent=a.role2);set('cred',e=>e.textContent=a.cred);
+set('line',e=>e.textContent=a.name+', '+a.role);
+set('tel',e=>{e.href='tel:'+a.tel;if(!/^Call$/.test(e.textContent))e.textContent=a.telS});
+set('mail',e=>{e.href='mailto:'+a.mail;if(!/^Email$/.test(e.textContent))e.textContent=a.mail});
+set('pic',e=>e.style.backgroundImage='url(assets/img/'+a.pic+'.webp)');
+set('wa',e=>e.href=wa('Hi '+first+", I'm looking at The Grove, Buxton report and have a question."));
+set('wa3d',e=>e.href=wa('Hi '+first+", I'd like to book a 3D video tour of The Grove, Buxton."));
+const who=q.get('for');
+if(who){const n=who.slice(0,40);document.getElementById('cvFor').textContent='Prepared for '+n;document.getElementById('introFor').textContent='Prepared for '+n+' · December 2026'}
+
+/* ---------------- cover ---------------- */
+const cover=document.getElementById('cover');
+const open=()=>{cover.classList.add('gone');document.body.style.overflow='';sessionStorage.setItem('grvOpen','1')};
+if(sessionStorage.getItem('grvOpen')||location.hash){cover.classList.add('gone')}else{document.body.style.overflow='hidden'}
+document.getElementById('enter').onclick=open;
+
+/* agent card */
+const ab=document.getElementById('agentBtn'),ac=document.getElementById('acard');
+ab.onclick=e=>{e.stopPropagation();const on=ac.classList.toggle('on');ab.setAttribute('aria-expanded',on)};
+document.addEventListener('click',e=>{if(!ac.contains(e.target)){ac.classList.remove('on');ab.setAttribute('aria-expanded','false')}});
+
+/* ---------------- canopy motif: slender columns, curved brackets, glazed ribs ---------------- */
+(function(){const s=document.getElementById('canopy1');let d='M0 18H1600M0 26H1600',g='';
+ for(let x=-40;x<1640;x+=160){d+=`M${x} 96V26M${x-3} 96V30M${x} 50C${x+20} 50 ${x+44} 40 ${x+60} 26M${x} 50C${x-20} 50 ${x-44} 40 ${x-60} 26`;
+  d+=`M${x-7} 92H${x+7}M${x-5} 30H${x+5}`;}
+ for(let x=0;x<1600;x+=20)g+=`M${x} 18L${x+10} 4`;
+ s.innerHTML=`<path d="${d}"/><path class="gl" d="${g}M0 4H1600"/>`;})();
+
+/* ---------------- chapters: toc + rail ---------------- */
+const chs=[...document.querySelectorAll('[data-ch]')];
+document.getElementById('toc').innerHTML=chs.map(c=>`<a href="#${c.id}"><i>${c.dataset.ch}</i><span>${c.dataset.title}<small>${c.dataset.sub}</small></span></a>`).join('');
+const rail=document.getElementById('rail');
+rail.innerHTML=chs.map(c=>`<a href="#${c.id}" data-id="${c.id}"><i></i><span>${c.dataset.ch} · ${c.dataset.title}</span></a>`).join('');
+
+/* ---------------- data ---------------- */
+const RATE={'One bed':125,'One bed large':140,'Two bed':165,'Two bed large':195};
+const FIX={1:3750,2:4050};
+const U=[[1,'First',2,699,'Two bed',234000],[2,'First',2,920,'Two bed large',265000],[3,'First',1,423,'One bed',177000],[4,'First',2,745,'Two bed',265000],[5,'First',1,455,'One bed',182000],[6,'First',2,674,'Two bed',218000],
+[7,'Second',2,699,'Two bed',229000],[8,'Second',2,920,'Two bed large',265000],[9,'Second',1,421,'One bed',177000],[10,'Second',2,665,'Two bed',244000],[11,'Second',1,611,'One bed large',187000],[12,'Second',2,770,'Two bed',229000],
+[13,'Third',1,603,'One bed large',192000],[14,'Third',2,861,'Two bed large',265000],[15,'Third',2,678,'Two bed',239000],[16,'Third',2,682,'Two bed',239000],[17,'Third',1,398,'One bed',161000]]
+ .map(r=>({n:r[0],fl:r[1],b:r[2],sq:r[3],t:r[4],p:r[5]}));
+/* Birch Stays v4 model: 3 night stays, £50 cleaning fee charged per stay, 15% fee + 20% VAT, £45 clean/linen per stay, 5% reserve, £3.50 a night consumables, fixed costs by beds */
+function model(rate,beds,occ){const nights=365*occ,stays=nights/3,gross=nights*rate+stays*50;
+ const c={fee:gross*.18,clean:stays*45,res:gross*.05,cons:nights*3.5,fix:FIX[beds]};
+ const net=gross-c.fee-c.clean-c.res-c.cons-c.fix;return{nights,stays,gross,c,net}}
+const fm=v=>'£'+Math.round(v).toLocaleString('en-GB');
+const pc=v=>(v*100).toFixed(1)+'%';
+const k=v=>'£'+(v/1000).toFixed(1)+'k';
+
+/* ---------------- occupancy chart ---------------- */
+const OCC=[['N',61],['D',65],['J',55],['F',62],['M',62],['A',69],['M',72],['J',71],['J',75],['A',78],['S',71],['O',74]];
+const occ=document.getElementById('occ'),max=100;
+occ.innerHTML=OCC.map(o=>`<div class="b${o[1]>=75?' hi':''}" data-h="${o[1]/max*100}"><span>${o[1]}%</span></div>`).join('')+`<div class="line" style="bottom:${75/max*100}%"></div>`;
+document.getElementById('occx').innerHTML=OCC.map(o=>`<span>${o[0]}</span>`).join('');
+
+/* ---------------- nightly rate ranges ---------------- */
+const RG=[{h:'One bed',l:96,p:[100,123,165,246],g:[['Grove',125],['Large',140]]},{h:'Two bed',l:136,p:[121,156,211,276],g:[['Grove',165],['Large',195]]}];
+const lo=80,hi=290,X=v=>((v-lo)/(hi-lo)*100).toFixed(2)+'%';
+document.getElementById('rng').innerHTML=RG.map(r=>`<h4>${r.h}<small>${r.l} listings</small></h4><div class="track"><div class="iqr" style="left:${X(r.p[0])};width:calc(${X(r.p[2])} - ${X(r.p[0])})"></div>
+${r.p.map((v,i)=>`<span class="t${i==1?' md':''}" style="left:${X(v)}">£${v}</span>`).join('')}
+${r.g.map((g,i)=>`<span class="g${i?' l':''}" style="left:${X(g[1])}"><em style="${i?'top:40px':''}">${g[0]} £${g[1]}</em></span>`).join('')}</div>`).join('');
+
+/* ---------------- calculator ---------------- */
+const sel=document.getElementById('apt'),rng=document.getElementById('occR');
+sel.innerHTML=U.map(u=>`<option value="${u.n}">Apartment ${String(u.n).padStart(2,'0')} · ${u.fl} floor · ${u.t.toLowerCase()} · ${u.sq} sq ft · ${fm(u.p)}</option>`).join('');
+sel.value=7;
+const COLS=[['Gross bookings','g','Gross'],['Birch Stays fee','fee','Fee'],['Cleaning and linen','clean','Clean'],['Furniture reserve','res','Reserve'],['Guest consumables','cons','Supplies'],['Fixed costs','fix','Fixed'],['Net income','n','Net']];
+const wf=document.getElementById('wf');
+wf.innerHTML=COLS.map((c,i)=>`<div class="c"><div class="bar ${c[1]=='g'?'g':c[1]=='n'?'n':'cost'+(c[1]=='fee'?' f':'')}"></div><div class="v"></div></div>`).join('');
+function calc(){
+ const u=U.find(x=>x.n==sel.value),o=rng.value/100,m=model(RATE[u.t],u.b,o);
+ rng.style.setProperty('--p',((rng.value-55)/30*100)+'%');
+ document.getElementById('occV').textContent=rng.value+'%';
+ document.getElementById('occN').textContent=Math.round(m.nights)+' nights · '+Math.round(m.stays)+' stays a year';
+ const top=60000,H=v=>v/top*100;
+ const cs=wf.querySelectorAll('.c');let run=m.gross;
+ const sub={g:`£${RATE[u.t]} a night plus cleaning fees`,fee:'15% plus VAT',clean:`£45 a stay, ${Math.round(m.stays)} stays`,res:'5% of bookings',cons:'£3.50 a night',fix:'Service charge, utilities, insurance, compliance',n:fm(m.net/12)+' a month'};
+ COLS.forEach((c,i)=>{const bar=cs[i].firstChild,v=cs[i].lastChild;let b0,h,val;
+  if(c[1]=='g'){b0=0;h=m.gross;val=fm(m.gross)}else if(c[1]=='n'){b0=0;h=m.net;val=fm(m.net)}else{const x=m.c[c[1]];run-=x;b0=run;h=x;val='('+fm(x)+')'}
+  bar.style.bottom=H(b0)+'%';bar.style.height=Math.max(H(h),.6)+'%';v.style.bottom=`calc(${H(b0+h)}% + 6px)`;v.textContent=val;});
+ document.getElementById('wfx').innerHTML=COLS.map(c=>`<div><span class="lgl">${c[0]}</span><span class="shl">${c[2]}</span><small>${sub[c[1]]}</small></div>`).join('');
+ document.getElementById('oNet').textContent=fm(m.net);document.getElementById('oMon').textContent=fm(m.net/12);
+ document.getElementById('oYld').textContent=pc(m.net/u.p);document.getElementById('oGross').textContent=pc(m.gross/u.p);
+}
+sel.onchange=calc;rng.oninput=calc;calc();
+
+/* ---------------- stress table ---------------- */
+const lab={60:'Cautious',65:'Birch Stays appraisal',70:'Close to market average',75:'Report base case',80:'Strong year'};
+document.getElementById('stressB').innerHTML=[60,65,70,75,80].map(o=>`<tr${o==75?' class="base"':''}><td>${o}%<small>${lab[o]}</small></td>${[['One bed',1],['Two bed',2],['One bed large',1],['Two bed large',2]].map(t=>`<td>${k(model(RATE[t[0]],t[1],o/100).net)}</td>`).join('')}</tr>`).join('');
+
+/* ---------------- Birch services ---------------- */
+const tick='<svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>';
+document.getElementById('svcL').innerHTML=['Dynamic pricing and revenue management','Professional photography, listings and marketing','Housekeeping, linen and photo-verified changeovers','Maintenance, upkeep and a trusted trade network','Compliance, health and safety, and security','A dedicated account manager with 24/7 support','Smart home technology and guest communication'].map(s=>`<li>${tick}<span>${s}</span></li>`).join('');
+
+/* ---------------- units ---------------- */
+function units(f){
+ const rows=U.filter(u=>f=='all'||u.fl==f||String(u.b)==f).map(u=>{const m=model(RATE[u.t],u.b,.75);
+  return `<tr><td class="n">Apartment ${String(u.n).padStart(2,'0')}<span class="tp">${u.fl} floor · ${u.t.toLowerCase()}</span></td><td class="hm">${u.sq}</td><td class="hm">£${RATE[u.t]}</td><td class="ne">${fm(m.net)}</td><td class="y">${pc(m.net/u.p)}</td><td class="p">${fm(u.p)}</td><td class="a"><a class="ask" href="${wa('Hi '+first+", I'm interested in Apartment "+u.n+' at The Grove, Buxton. Is it still available?')}" target="_blank" rel="noopener">Ask about this one</a></td></tr>`});
+ document.getElementById('unitsB').innerHTML=rows.join('');
+}
+units('all');
+document.getElementById('filt').onclick=e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('#filt button').forEach(x=>x.classList.toggle('on',x==b));units(b.dataset.f)};
+
+/* trustpilot stars */
+const star='<svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17.5 5.9 21l1.5-6.8L2.2 9.6l6.9-.7z"/></svg>';
+document.getElementById('tpst').innerHTML=('<i>'+star+'</i>').repeat(5);
+
+/* ---------------- reveal + counters + chart animation ---------------- */
+function counter(el){const end=+el.dataset.count,pre=el.dataset.pre||'',t0=performance.now();
+ const step=t=>{const p=Math.min(1,(t-t0)/1300),e=1-Math.pow(1-p,3);el.textContent=pre+Math.round(end*e).toLocaleString('en-GB');if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)}
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;const t=en.target;t.classList.add('in');io.unobserve(t);
+ if(t.dataset.count)counter(t);
+ t.querySelectorAll&&t.querySelectorAll('.occ .b').forEach((b,i)=>setTimeout(()=>b.style.height=b.dataset.h+'%',i*50));
+ t.querySelectorAll&&t.querySelectorAll('.vs-row i').forEach(b=>b.style.width='calc('+b.dataset.w+'% - 110px)');
+}),{threshold:.15});
+document.querySelectorAll('.rv,[data-count]').forEach(e=>io.observe(e));
+
+/* rail + dock state */
+const dock=document.getElementById('dock');
+function onScroll(){const y=innerHeight*.4;let cur=null;
+ chs.forEach(c=>{const r=c.getBoundingClientRect();if(r.top<y&&r.bottom>y)cur=c});
+ rail.classList.toggle('on',!!cur);rail.classList.toggle('ondark',!!(cur&&cur.classList.contains('dark')));
+ rail.querySelectorAll('a').forEach(l=>l.classList.toggle('on',cur&&l.dataset.id==cur.id));
+ dock.classList.toggle('on',scrollY>500);}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+})();
+</script>
+</body>
+</html>
