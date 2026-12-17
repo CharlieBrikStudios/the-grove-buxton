@@ -8,12 +8,12 @@
 import * as THREE from 'three';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
-import { CUT } from './materials.js?v=1796740000';
-import { finishUV } from './finishes.js?v=1796740000';
-import { Kit, sofa, bed, bedside, wardrobe, kitchen, chair, diningTable, coffeeTable2, rug, pot } from './furniture.js?v=1796740000';
-import { phFitMats, PH_LOOKS } from './phfit.js?v=1796740000';
-import { GRV_FIT } from './grv_rooms.js?v=1796740000';
-import { GRV_OPENINGS } from './grvbuild.js?v=1796740000';
+import { CUT } from './materials.js?v=1796750000';
+import { finishUV } from './finishes.js?v=1796750000';
+import { Kit, sofa, bed, bedside, wardrobe, kitchen, chair, diningTable, coffeeTable2, rug, pot } from './furniture.js?v=1796750000';
+import { phFitMats, PH_LOOKS } from './phfit.js?v=1796750000';
+import { GRV_FIT } from './grv_rooms.js?v=1796750000';
+import { GRV_OPENINGS } from './grvbuild.js?v=1796750000';
 
 const H0 = 2.45;       // floor to ceiling (the slab above has its underside at 2.46)
 const H2 = 2.22;       // the top floor: under the main roof's eaves (7.7, 2.3 above the floor), so no roof timbers show at the ceiling's edge

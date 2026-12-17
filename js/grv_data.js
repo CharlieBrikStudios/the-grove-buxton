@@ -9,7 +9,7 @@
 // Footprints are stored as [u0, v0, u1, v1] with v negated, the convention the engine uses for plan-frame buildings.
 // Heights: the model's datum (y = 0) is the FIRST floor (+2.70 above the Grove Parade pavement), so floor f of the
 // selector sits at f x 2.70 like the other plan-frame sites; the shops' ground floor is at y = -2.70.
-import { GRV_FIT } from './grv_rooms.js?v=1796740000';
+import { GRV_FIT } from './grv_rooms.js?v=1796750000';
 export const GRV_FH = 2.7;
 export const GRV_GF = -2.7;   // the ground floor (shops), below the datum
 export const GRV_SITE = {
