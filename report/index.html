@@ -252,6 +252,9 @@ input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;bac
 .calc-out b{display:block;font:400 30px/1.1 var(--serif)}
 .calc-out b.hl{color:var(--forest)}
 .calc .small{color:var(--mute)}
+.exbox{border:1px solid var(--line);background:#fff;border-radius:4px;padding:11px 14px}
+.exbox b{display:block;font:400 17px var(--serif)}
+.exbox span{font-size:13px;color:var(--mute)}
 .calc-out span{font:500 10px/1.5 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
 .stress{margin-top:60px}
 .stress table{width:100%;border-collapse:collapse;margin-top:18px}
@@ -457,7 +460,7 @@ footer .fl{display:flex;justify-content:center;gap:26px;align-items:center;font:
   </div>
 </div></header>
 
-<div class="prestrip"><div class="wrap"><span><b>Private pre-launch</b> &nbsp; You're early: The Grove isn't on the open market yet.</span><a href="#apartments">See the seventeen apartments</a></div></div>
+<div class="prestrip"><div class="wrap"><span><b>Private pre-launch</b> &nbsp; You're early: The Grove isn't on the open market yet.</span><a href="#apartments">Choose yours on a 3D video tour</a></div></div>
 
 <nav class="rail" id="rail" aria-label="Chapters"></nav>
 
@@ -477,8 +480,8 @@ footer .fl{display:flex;justify-content:center;gap:26px;align-items:center;font:
     <div><b>Q2 2027</b><span>Completion target</span></div>
     <div><b>17</b><span>6 one bed · 11 two bed</span></div>
     <div><b>Grade II</b><span>Listed, est. c.1770</span></div>
-    <div><b>£161,000</b><span>Prices from</span></div>
-    <div><b>Up to 13.4%</b><span>Projected net yield</span></div>
+    <div><b>£229,000</b><span>Example two bed</span></div>
+    <div><b>12.7%</b><span>Net yield, example two bed</span></div>
     <div><b>Birch Stays</b><span>Operator, from handover</span></div>
   </div>
 </div></section>
@@ -496,6 +499,7 @@ footer .fl{display:flex;justify-content:center;gap:26px;align-items:center;font:
     <div><b class="num">13.4%</b><span>Projected net yield, up to</span><em>After the Birch Stays fee, cleaning, linen, consumables, reserve and fixed costs</em></div>
     <div><b class="num">75%</b><span>Occupancy assumed</span><em>Against a High Peak average of 68% and a summer peak of 78%</em></div>
   </div>
+  <p class="small" style="margin-top:26px">Example two bed: £229,000, £165 a night, 12.7% projected net yield at 75% occupancy.</p>
   <div class="toc" id="toc"></div>
 </div></section>
 
@@ -596,9 +600,9 @@ footer .fl{display:flex;justify-content:center;gap:26px;align-items:center;font:
 
   <div class="calc rv" id="calc">
     <span class="kick">From booking to bank</span>
-    <h3 style="margin-top:10px">Pick an apartment. Move the occupancy.</h3>
+    <h3 style="margin-top:10px">Move the occupancy. Watch the income.</h3>
     <div class="ctl">
-      <div><label for="apt">Apartment</label><select id="apt"></select></div>
+      <div><label>Worked example</label><div class="exbox"><b>Example two bed</b><span>699 sq ft · £165 a night · £229,000</span></div></div>
       <div><label for="occR">Occupancy</label><div class="occval"><b id="occV">75%</b><span id="occN">274 nights · 91 stays a year</span></div>
         <input type="range" id="occR" min="55" max="85" step="1" value="75" aria-label="Occupancy"><div class="ticks"><span>55%</span><span>Market average 68%</span><span>85%</span></div></div>
     </div>
@@ -667,11 +671,17 @@ footer .fl{display:flex;justify-content:center;gap:26px;align-items:center;font:
     <figure><div class="im" style="background-image:url(assets/img/cgi-one.webp)"><span class="cap">CGI · one bed</span></div><figcaption><h3>One bed</h3><span>6 apartments · 398 to 611 sq ft · from £125 a night</span></figcaption></figure>
     <figure><div class="im" style="background-image:url(assets/img/cgi-two.webp)"><span class="cap">CGI · two bed</span></div><figcaption><h3>Two bed</h3><span>11 apartments · 665 to 920 sq ft · from £165 a night</span></figcaption></figure>
   </div>
-  <p class="rv" style="max-width:720px">Seventeen apartments, sold individually, across the first, second and third floors. Each is finished to one design-led standard, so every guest arrives to something they cannot find elsewhere in town. Net income and yield below are at 75% occupancy.</p>
-  <div class="filt rv" id="filt"><button class="on" data-f="all">All 17</button><button data-f="First">First floor</button><button data-f="Second">Second floor</button><button data-f="Third">Third floor</button><button data-f="1">One bed</button><button data-f="2">Two bed</button></div>
-  <table class="units rv"><thead><tr><th>Apartment</th><th class="hm">Sq ft</th><th class="hm">Nightly</th><th>Net a year</th><th>Net yield</th><th>Price</th><th></th></tr></thead><tbody id="unitsB"></tbody></table>
-  <div class="totals rv"><div><b>17</b><span>Apartments</span></div><div><b>11,224</b><span>Sq ft in total</span></div><div><b>£161,000</b><span>Prices from</span></div><div><b>11.0% to 13.4%</b><span>Projected net yield</span></div></div>
-  <p class="small" style="margin-top:18px">Prices subject to contract and availability. Areas from the developer's schedule. Interior images are computer generated and indicative.</p>
+  <p class="lede rv" style="max-width:720px">Seventeen apartments, sold individually, across the first, second and third floors of a Grade II listed building. Each is finished to one design-led standard, so every guest arrives to something they cannot find elsewhere in town.</p>
+  <div class="m3d rv" style="margin-top:40px">
+    <div class="pic" style="background-image:url(assets/img/m3d-hero.webp)"><span class="cap">3D model · Grove Parade</span></div>
+    <div class="txt">
+      <span class="kick">Choose yours on a 3D video tour</span>
+      <h3>We pick it together, live.</h3>
+      <p style="opacity:.85">A short video call: we go round the 3D model of the finished building, look at the apartments still available and the numbers for each, and you choose the one that suits you.</p>
+      <div class="ctas"><a class="btn" data-a="wa3d" href="#" target="_blank" rel="noopener">Book a 3D video tour</a><a class="btn ghost" data-a="wa" href="#" target="_blank" rel="noopener">WhatsApp me</a></div>
+    </div>
+  </div>
+  <p class="small" style="margin-top:18px">Interior images are computer generated and indicative.</p>
 </div></section>
 
 <!-- ================= VIII NEXT STEPS ================= -->
@@ -715,14 +725,13 @@ footer .fl{display:flex;justify-content:center;gap:26px;align-items:center;font:
   <ul>
     <li><b>Birch Stays</b> · The Grove short let appraisal, revision v4, November 2026</li>
     <li><b>PriceLabs</b> · High Peak neighbourhood data, occupancy and nightly rates, pulled 25 November 2026</li>
-    <li><b>BRIK Studios</b> · The Grove price schedule, November 2026</li>
     <li><b>BRIK Studios</b> · The Grove updated appraisal, November 2026 (rental evidence)</li>
     <li><b>Historic England</b> · List entry 1257938, The Grove Hotel, Grade II</li>
     <li><b>High Peak Borough Council</b> · Planning permission and listed building consent, October 2025</li>
     <li><b>HMRC</b> · VAT Notice 709/3, hotels and holiday accommodation</li>
     <li><b>Champneys Buxton Crescent</b> · Resident offer, confirmed December 2026</li>
   </ul>
-  <p class="notice"><b style="font-weight:500">Important.</b> Figures are projections, not guarantees. They apply the costs and nightly rates of the Birch Stays revised short let appraisal (v4) at 75% occupancy, above that appraisal's base case of 65%, with market data from PriceLabs High Peak market data pulled 25 November 2026. Net income is after management fees, VAT on the management fee, a furniture reserve and running costs, but before mortgage costs and income or corporation tax. Actual returns depend on occupancy, rates, costs and local regulation. Prices are subject to contract and availability. Interior images are computer generated and indicative; 3D model views are illustrative. Buyers should take independent financial, tax and legal advice.</p>
+  <p class="notice"><b style="font-weight:500">Important.</b> Figures are projections, not guarantees. They apply the costs and nightly rates of the Birch Stays revised short let appraisal (v4) at 75% occupancy, above that appraisal's base case of 65%, with market data from PriceLabs High Peak market data pulled 25 November 2026. Net income is after management fees, VAT on the management fee, a furniture reserve and running costs, but before mortgage costs and income or corporation tax. Actual returns depend on occupancy, rates, costs and local regulation. The example price is subject to contract and availability. Interior images are computer generated and indicative; 3D model views are illustrative. Buyers should take independent financial, tax and legal advice.</p>
 </div></section>
 </main>
 
@@ -788,10 +797,6 @@ rail.innerHTML=chs.map(c=>`<a href="#${c.id}" data-id="${c.id}"><i></i><span>${c
 /* ---------------- data ---------------- */
 const RATE={'One bed':125,'One bed large':140,'Two bed':165,'Two bed large':195};
 const FIX={1:3750,2:4050};
-const U=[[1,'First',2,699,'Two bed',234000],[2,'First',2,920,'Two bed large',265000],[3,'First',1,423,'One bed',177000],[4,'First',2,745,'Two bed',265000],[5,'First',1,455,'One bed',182000],[6,'First',2,674,'Two bed',218000],
-[7,'Second',2,699,'Two bed',229000],[8,'Second',2,920,'Two bed large',265000],[9,'Second',1,421,'One bed',177000],[10,'Second',2,665,'Two bed',244000],[11,'Second',1,611,'One bed large',187000],[12,'Second',2,770,'Two bed',229000],
-[13,'Third',1,603,'One bed large',192000],[14,'Third',2,861,'Two bed large',265000],[15,'Third',2,678,'Two bed',239000],[16,'Third',2,682,'Two bed',239000],[17,'Third',1,398,'One bed',161000]]
- .map(r=>({n:r[0],fl:r[1],b:r[2],sq:r[3],t:r[4],p:r[5]}));
 /* Birch Stays v4 model: 3 night stays, £50 cleaning fee charged per stay, 15% fee + 20% VAT, £45 clean/linen per stay, 5% reserve, £3.50 a night consumables, fixed costs by beds */
 function model(rate,beds,occ){const nights=365*occ,stays=nights/3,gross=nights*rate+stays*50;
  const c={fee:gross*.18,clean:stays*45,res:gross*.05,cons:nights*3.5,fix:FIX[beds]};
@@ -814,14 +819,13 @@ ${r.p.map((v,i)=>`<span class="t${i==1?' md':''}" style="left:${X(v)}">£${v}</s
 ${r.g.map((g,i)=>`<span class="g${i?' l':''}" style="left:${X(g[1])}"><em style="${i?'top:40px':''}">${g[0]} £${g[1]}</em></span>`).join('')}</div>`).join('');
 
 /* ---------------- calculator ---------------- */
-const sel=document.getElementById('apt'),rng=document.getElementById('occR');
-sel.innerHTML=U.map(u=>`<option value="${u.n}">Apartment ${String(u.n).padStart(2,'0')} · ${u.fl} floor · ${u.t.toLowerCase()} · ${u.sq} sq ft · ${fm(u.p)}</option>`).join('');
-sel.value=7;
+const rng=document.getElementById('occR');
+const EX={t:'Two bed',b:2,p:229000};
 const COLS=[['Gross bookings','g','Gross'],['Birch Stays fee','fee','Fee'],['Cleaning and linen','clean','Clean'],['Furniture reserve','res','Reserve'],['Guest consumables','cons','Supplies'],['Fixed costs','fix','Fixed'],['Net income','n','Net']];
 const wf=document.getElementById('wf');
 wf.innerHTML=COLS.map((c,i)=>`<div class="c"><div class="bar ${c[1]=='g'?'g':c[1]=='n'?'n':'cost'+(c[1]=='fee'?' f':'')}"></div><div class="v"></div></div>`).join('');
 function calc(){
- const u=U.find(x=>x.n==sel.value),o=rng.value/100,m=model(RATE[u.t],u.b,o);
+ const u=EX,o=rng.value/100,m=model(RATE[u.t],u.b,o);
  rng.style.setProperty('--p',((rng.value-55)/30*100)+'%');
  document.getElementById('occV').textContent=rng.value+'%';
  document.getElementById('occN').textContent=Math.round(m.nights)+' nights · '+Math.round(m.stays)+' stays a year';
@@ -835,7 +839,7 @@ function calc(){
  document.getElementById('oNet').textContent=fm(m.net);document.getElementById('oMon').textContent=fm(m.net/12);
  document.getElementById('oYld').textContent=pc(m.net/u.p);document.getElementById('oGross').textContent=pc(m.gross/u.p);
 }
-sel.onchange=calc;rng.oninput=calc;calc();
+rng.oninput=calc;calc();
 
 /* ---------------- stress table ---------------- */
 const lab={60:'Cautious',65:'Birch Stays appraisal',70:'Close to market average',75:'Report base case',80:'Strong year'};
@@ -845,14 +849,6 @@ document.getElementById('stressB').innerHTML=[60,65,70,75,80].map(o=>`<tr${o==75
 const tick='<svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>';
 document.getElementById('svcL').innerHTML=['Dynamic pricing and revenue management','Professional photography, listings and marketing','Housekeeping, linen and photo-verified changeovers','Maintenance, upkeep and a trusted trade network','Compliance, health and safety, and security','A dedicated account manager with 24/7 support','Smart home technology and guest communication'].map(s=>`<li>${tick}<span>${s}</span></li>`).join('');
 
-/* ---------------- units ---------------- */
-function units(f){
- const rows=U.filter(u=>f=='all'||u.fl==f||String(u.b)==f).map(u=>{const m=model(RATE[u.t],u.b,.75);
-  return `<tr><td class="n">Apartment ${String(u.n).padStart(2,'0')}<span class="tp">${u.fl} floor · ${u.t.toLowerCase()}</span></td><td class="hm">${u.sq}</td><td class="hm">£${RATE[u.t]}</td><td class="ne">${fm(m.net)}</td><td class="y">${pc(m.net/u.p)}</td><td class="p">${fm(u.p)}</td><td class="a"><a class="ask" href="${wa('Hi '+first+", I'm interested in Apartment "+u.n+' at The Grove, Buxton. Is it still available?')}" target="_blank" rel="noopener">Ask about this one</a></td></tr>`});
- document.getElementById('unitsB').innerHTML=rows.join('');
-}
-units('all');
-document.getElementById('filt').onclick=e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('#filt button').forEach(x=>x.classList.toggle('on',x==b));units(b.dataset.f)};
 
 /* trustpilot stars */
 const star='<svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17.5 5.9 21l1.5-6.8L2.2 9.6l6.9-.7z"/></svg>';
